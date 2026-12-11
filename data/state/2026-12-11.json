@@ -1,0 +1,1759 @@
+{
+  "date": "2026-12-11",
+  "morning": {
+    "stories": [
+      {
+        "story_id": "096da612bc911d5f",
+        "continued_from": null,
+        "headline": "Flere drept i nattlige russiske angrep mot Ukraina",
+        "ingress": "Flere mennesker ble drept og skadet i nattlige russiske angrep mot Ukraina, blant annet i Makariv nær Kyiv.",
+        "summary": "Natt til fredag ble Ukraina rammet av nye russiske angrep. Ifølge opplysninger fra kildene ble totalt mellom to og seks mennesker drept i angrepene, som blant annet rammet området Makariv i nærheten av Ukrainas hovedstad Kyiv. Lokale myndigheter, representert ved den lokale lederen Vadym Tokar, bekreftet at minst to personer miste livet i et missilangrep utenfor Kyiv, hvor flere også skal ha blitt skadet og fanget under ruinene etter ødeleggelsene. Kildene opererer med noe varierende samlet dødstall på tvers av artiklene, der Aftenposten melder om seks drepte totalt, mens Nettavisen omtaler fire drepte og VG fokuserer på de to bekreftede dødsfallene i selve Makariv-området. Angrepene understreker den vedvarende og alvorlige trusselen mot sivilbefolkningen og infrastruktur i regionen. Det foreløpig ikke kommet fullstendige detaljer omfanget av materielle ødeleggelser utover de direkte meldingene om rammede bygninger og redningsaksjoner for å lokalisere overlevende i ruinene. Slike nattlige angrep har vært en gjentakende del av konflikten, og situasjonen på bakken er fortsatt uoversiktlig mens redningsarbeidere jobber på spreng i de berørte områdene for å hjelpe sårede og hente ut eventuelle andre ofre som fremdeles kan befinne seg fastklemt i ruinene etter missilnedslagene i løpet av nattetimene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/JnJzyj/lokalleder-to-drept-i-missilangrep-utenfor-kyiv?utm_medium=rss",
+            "title": "To drept i missilangrep utenfor Kyiv",
+            "is_secondary": false,
+            "published_at": "2026-12-11T04:44:46+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/OyQv7O/seks-drept-i-nattlige-russiske-angrep-mot-ukraina?utm_medium=rss",
+            "title": "Seks drept i nattlige russiske angrep mot Ukraina",
+            "is_secondary": false,
+            "published_at": "2026-12-11T04:57:29+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/nyheter/fire-drept-i-nattlige-russiske-angrep-mot-ukraina/s/80-95-329384",
+            "title": "Fire drept i nattlige russiske angrep",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:51:41+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "41dda9b073358887",
+        "continued_from": null,
+        "headline": "Høyre-topp brøt Stortingets aksjeregler og legger seg flat",
+        "ingress": "Mahmoud Farahmand (H) har brutt Stortingets aksjeregler etter å ha stilt spørsmål om et selskap han eide aksjer i.",
+        "summary": "Høyre-politiker Mahmoud Farahmand innrømmer regelbrudd og legger seg helt flat etter å ha stilt spørsmål til statsråder om Solstad-aksjonærer og selve selskapet han eide aksjer i på Stortinget. Ifølge kildene har Farahmand ved to anledninger tatt opp behandlingen av disse aksjonærene i løpet av sitt virke som stortingspolitiker, til tross for at han selv hadde økonomiske interesser knyttet til selskapet det gjelder. Dette utgjør et brudd på de gjeldende reglene for habilitet og aksjehandel for folkevalgte på Stortinget. Sakens alvorlighet understrekes av politikeres egen erkjennelse av feiltrinnet, og situasjonen har vakt oppmerksomhet rundt kontrollen og etterlevelsen av regelverket for politikeres aksjeeierskap og mulige interessekonflikter. Det er foreløpig ikke kjent hvilke konkrete politiske eller administrative konsekvenser regelbruddet vil få for Farahmand utover den offentlige beklagelsen der han opplyser at han legger seg flat. Saken føyer seg inn i en rekke tidligere episoder der norske politikeres aksjehandler og habilitet har blitt satt under lupen av både medier og kontrollorganer, noe som har ført til strengere fokus på å forhindre at folkevalgte blander personlige økonomiske interesser med sin politiske saksbehandling og parlamentariske arbeid.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/marked/stortingspolitiker-fra-hoyre-tatt-for-aksjekjop/2-1-2087492",
+            "title": "Stortingspolitiker fra Høyre tatt for aksjekjøp",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:26:39+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/boers-og-finans/i/Vxqm4J/broet-stortingets-aksjeregler-legger-meg-flat?utm_medium=rss",
+            "title": "Brøt Stortingets aksjeregler: – Legger meg flat",
+            "is_secondary": false,
+            "published_at": "2026-12-11T05:07:45+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://e24.no/i/Vxqm4J?utm_medium=rss",
+            "title": "Brøt Stortingets aksjeregler: – Legger meg flat",
+            "is_secondary": false,
+            "published_at": "2026-12-11T05:38:55+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "db0e7ad2660f5855",
+        "continued_from": null,
+        "headline": "Nscale avviser salgsrykter og finansieringsutfordringer",
+        "ingress": "Nscale avviser blankt rykter om et potensielt salg av Monarch-prosjektet i USA for å skaffe frisk kapital.",
+        "summary": "Det Aker-dominerte selskapet Nscale avviser bestemt rykter som har versert om et potensialt salg av Monarch-prosjektet i USA. Spekulasjonene ble opprinnelig brakt til torvs av Financial Times, som hevdet at styret i selskapet vurderte et slikt salg som en av flere mulige strategiske veier for å skaffe nødvendige penger. Samtidig bekreftes det fra kildene at byggearbeidene i Vest-Virginia for øyeblikket er satt på midlertidig pause, ettersom selskapet jobber aktivt med å sikre den nødvendige finansieringen for å kunne fortsette prosjektet som planlagt. Selskapet står altså fast på at et salg ikke er aktuelt, til tross for at pausen i anleggsarbeidet indikerer at det foreligger økonomiske og finansielle utfordringer som må løses. Situasjonen illustrerer kompleksiteten i store industri- og infrastrukturprosjekter der ekstern finansiering er avgjørende for fremdriften. Det gjenstår å se hvordan Nscale vil løse finansieringsbehovet for anlegget i Vest-Virginia fremover, og om markedet vil slå seg til ro med selskapets avvisning av salgsryktene som ble formidlet i internasjonal næringslivspresse de siste dagene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/marked/nscale/aker/nscale-avviser-salgsrykter/2-1-2087446",
+            "title": "Nscale avviser salgsrykter",
+            "is_secondary": false,
+            "published_at": "2026-12-10T19:52:53+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/naeringsliv/i/Xo8rVW/nscale-avviser-planer-om-salg?utm_medium=rss",
+            "title": "Nscale avviser planer om salg",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:43:44+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "0bb92bb5db4d260c",
+        "continued_from": null,
+        "headline": "Nvidia-sjefen vil begrense Kina-smugling med ny forretningsmodell",
+        "ingress": "Nvidia-sjef Jensen Huang foreslår å leie ut KI-servere for å hindre uønsket Kina-smugling.",
+        "summary": "Under en høring kom Nvidia-sjef Jensen Huang med en uvanlig innrømmelse og foreslo en ny forretningsmodell for å dempe bekymringene rundt teknologi som havner på avveie. Huang ba torsdag Kongressen om unnskyldning og lanserte en plan om å leie ut kunstig intelligens-servere (KI-servere) til regionale skyselskaper i steden for å selge maskinvaren direkte, med mål om å begrense og kontrollere uønsket Kina-smugling av avansert teknologi. Forslaget har imidlertid ikkestøtte fra alle hold, og flere komitémedlemmer har uttrykt skepsis ved å påpeke at sjefen handler altfor sent med sine tiltak. Kritikerne mener at slike initiativer burde kommet mye tidligere for å forhindre lekkasje av sensitiv teknologi til stormakter som er underlagt strenge eksportrestriksjoner. Saken belyser den vedvarende spenningen mellom store teknologiselskaper og amerikanske myndigheter når det gjelder eksportkontroll, nasjonal sikkerhet og global handel med avanserte mikrobrikker og superdatamaskiner. Det gjenstår å se om den foreslåtte utleiemodellen vil bli godkjent eller om den vil bli møtt med enda strengere reguleringer fra politisk hold i USA i tiden som kommer.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "rom_cyber",
+        "secondary_tags": [],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/utenriks/kunstig-intelligens/nvidia/jensen-huang/nvidia-sjefen-vil-begrense-kina-smugling-med-ny-forretningsmodell/2-1-2087477",
+            "title": "Nvidia-sjefen vil begrense Kina-smugling med ny forretningsmodell",
+            "is_secondary": false,
+            "published_at": "2026-12-11T03:00:52+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "a28f3a25181f4e19",
+        "continued_from": null,
+        "headline": "Hertuginne Meghans far nekter straffskyld for overgrepsbilder",
+        "ingress": "Thomas Markle (82) nektet straffskyld i retten og uttaler at han slo en milliardær med vilje.",
+        "summary": "Thomas Markle, som er hertuginne Meghans 82 år gamle far, har i et rettsmøte formelt nektet straffskyld for anklagene om oppbevaring av overgrepsbilder. Saken har vakt oppsikt i internasjonale medier, ikke minst på grunn av familierelasjonen til den britiske kongefamilien, men også som følge av andre oppsiktsvekkende uttalelser fra 80-åringen. For første gang har han nemlig stått frem og fortalt detaljer rundt en hendelse der han slo en milliardær i ansiktet. Ifølge Markle selv var målet bak den fysiske konfrontasjonen å bli anmeldt, og han understreker i intervjuer at han ikke angrer på noe av det han har gjort. Disse utsagnene fremstår som sterke meningsytringer og personlige vurderinger fra hovedpersonen selv, og dekningen bærer preg av å være en blanding av rettslig nyhetsrapportering og subjektive karakteristikker fra Markle. Mens tiltalen om overgrepsbilder håndteres i det ordinære rettssystemet med full nektelse fra tiltalte, fortsetter de personlige utspillene å skape overskrifter i britiske og internasjonale medier. Det er ventet videre rettslige skritt for å avklare anklagene om bildeoppbevaring, mens motivet bak voldshendelsen mot milliardæren forblir et omstridt og mye omtalt tema i offentligheten.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/rampelys/i/KLy0XM/hertuginne-meghans-far-tiltalt-nektet-straffskyld?utm_medium=rss",
+            "title": "Hertuginne Meghans far nekter straffskyld",
+            "is_secondary": false,
+            "published_at": "2026-12-11T02:27:13+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/j3B4r0/hertuginne-meghans-far-nektet-straffskyld-i-rettsmoete?utm_medium=rss",
+            "title": "Hertuginne Meghans far nektet straffskyld i rettsmøte",
+            "is_secondary": false,
+            "published_at": "2026-12-10T23:29:24+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19524434",
+            "title": "Slo milliardær i ansiktet: – Jeg angrer ikke på noe",
+            "is_secondary": false,
+            "published_at": "2026-12-11T02:22:48+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "4afc291eb4d70e43",
+        "continued_from": null,
+        "headline": "Norges Russland-nei stopper to internasjonale tennisturneringer",
+        "ingress": "Norges avvisning av russiske utøvere fører til at to tennisturneringer må avlyses.",
+        "summary": "To internasjonale tennisturneringer som skulle vært arrangert på norsk jord, blir nå tvunget til å avlyses. Årsaken til denne beslutningen er de gjeldende internasjonale reglene som kolliderer med Norges restriktive linje overfor russiske og belarusiske idrettsutøvere. Norges idrettsmyndigheter og særforbund har opprettholdt et nei til deltakelse for utøvere fra disse nasjonene som følge av krigen i Ukraina, noe som gjør det umulig å oppfylle kravene til internasjonale rankingturneringer som krever åpen adgang for alle kvalifiserte spillere i henhold til de globale forbundenes regelverk. Konsekvensen er at tennissporten i Norge mister viktige arrangementer, noe som rammer både rekruttering, profilering og norske utøveres mulighet til å konkurrere på hjemmebane på internasjonalt nivå. Sakene i både VG og Nettavisen peker samlet på at konflikten mellom nasjonale sanksjoner og internasjonale idrettsorganisasjoners regelverk nå direkte går ut over arrangører og spillere i Norge. Det foreligger foreløpig ikke noen løsning på denne betente situasjonen, og så lenge de norske retningslinjene står fast i sin nåværende form, vil det trolig være svært vanskelig å avvikle turneringer med internasjonal status i landet vårt uten at regelverket dispenseres, noe som per i dag fremstår som lite sannsynlig basert på de offisielle føringene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sport",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/sport/i/JnJza8/tennis-norges-russland-nei-stopper-to-proffturneringer?utm_medium=rss",
+            "title": "Tennis: Norges Russland-nei stopper to proffturneringer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:20:31+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/sport/norge-fratas-tennis-turneringer-etter-russland-nei/s/80-95-329399",
+            "title": "Tennis: Norges Russland-nei stopper to proffturneringer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:55:10+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "485340b9ca29dea8",
+        "continued_from": null,
+        "headline": "Strakstiltak og buss for tog på Østlandet",
+        "ingress": "Nye strakstiltak innføres for å avhjelpe det vedvarende togkaoset på Østlandet.",
+        "summary": "Flere medier melder at det innføres strakstiltak på Østlandet for å møte de store utfordringene i jernbanetrafikken. Fra slutten av januar blir det innført buss for tog på hele eller deler av fire utvalgte linjer. Som ledd i arbeidet med å avhjelpe situasjonen, flyttes togmateriell fra strekninger med få reisende over til de mest fulle linjene i regionen. Samtidig meldes det om store konsekvenser for de reisende. Stappfulle tog og et sterkt redusert togtilbud har skapt stor irritasjon og frustrasjon blant publikum. Konduktør Karianne Lilleng forteller at hun opplever denne frustrasjonen på nært hold i sin hverdag, og påpeker at de reisende etter hvert har blitt vant til at kollektivtilbudet ikke fungerer som det skal. Tiltakene er bekreftede grep fra myndigheter og togselskaper for å bedre regulariteten og avlaste de hardest rammede strekningene, mens reaksjonene fra ansatte og passasjerer belyser den krevende situasjonen som har vedvart over tid i togsektoren på Østlandet.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/WmOEPQ/innfoerer-strakstiltak-mot-togkaoset?utm_medium=rss",
+            "title": "Innfører strakstiltak mot togkaoset på Østlandet",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:00:35+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/norge/i/4E19pg/strakstiltak-mot-togkaoset-klare-buss-for-tog-paa-hele-eller-deler-av-fire-linjer?utm_medium=rss",
+            "title": "Strakstiltak mot togkaoset klare: Buss for tog på hele eller deler av fire linjer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:01:23+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19524528",
+            "title": "Strakstiltak mot togkaoset klare: Buss for tog på hele eller deler av fire linjer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:04:55+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19514017",
+            "title": "Konduktør om togkaoset: – Blir vant til at ting ikke går som det skal",
+            "is_secondary": false,
+            "published_at": "2026-12-11T05:11:13+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      }
+    ],
+    "displayed_stories": [
+      {
+        "story_id": "096da612bc911d5f",
+        "continued_from": null,
+        "headline": "Flere drept i nattlige russiske angrep mot Ukraina",
+        "ingress": "Flere mennesker ble drept og skadet i nattlige russiske angrep mot Ukraina, blant annet i Makariv nær Kyiv.",
+        "summary": "Natt til fredag ble Ukraina rammet av nye russiske angrep. Ifølge opplysninger fra kildene ble totalt mellom to og seks mennesker drept i angrepene, som blant annet rammet området Makariv i nærheten av Ukrainas hovedstad Kyiv. Lokale myndigheter, representert ved den lokale lederen Vadym Tokar, bekreftet at minst to personer miste livet i et missilangrep utenfor Kyiv, hvor flere også skal ha blitt skadet og fanget under ruinene etter ødeleggelsene. Kildene opererer med noe varierende samlet dødstall på tvers av artiklene, der Aftenposten melder om seks drepte totalt, mens Nettavisen omtaler fire drepte og VG fokuserer på de to bekreftede dødsfallene i selve Makariv-området. Angrepene understreker den vedvarende og alvorlige trusselen mot sivilbefolkningen og infrastruktur i regionen. Det foreløpig ikke kommet fullstendige detaljer omfanget av materielle ødeleggelser utover de direkte meldingene om rammede bygninger og redningsaksjoner for å lokalisere overlevende i ruinene. Slike nattlige angrep har vært en gjentakende del av konflikten, og situasjonen på bakken er fortsatt uoversiktlig mens redningsarbeidere jobber på spreng i de berørte områdene for å hjelpe sårede og hente ut eventuelle andre ofre som fremdeles kan befinne seg fastklemt i ruinene etter missilnedslagene i løpet av nattetimene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/JnJzyj/lokalleder-to-drept-i-missilangrep-utenfor-kyiv?utm_medium=rss",
+            "title": "To drept i missilangrep utenfor Kyiv",
+            "is_secondary": false,
+            "published_at": "2026-12-11T04:44:46+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/OyQv7O/seks-drept-i-nattlige-russiske-angrep-mot-ukraina?utm_medium=rss",
+            "title": "Seks drept i nattlige russiske angrep mot Ukraina",
+            "is_secondary": false,
+            "published_at": "2026-12-11T04:57:29+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/nyheter/fire-drept-i-nattlige-russiske-angrep-mot-ukraina/s/80-95-329384",
+            "title": "Fire drept i nattlige russiske angrep",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:51:41+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "41dda9b073358887",
+        "continued_from": null,
+        "headline": "Høyre-topp brøt Stortingets aksjeregler og legger seg flat",
+        "ingress": "Mahmoud Farahmand (H) har brutt Stortingets aksjeregler etter å ha stilt spørsmål om et selskap han eide aksjer i.",
+        "summary": "Høyre-politiker Mahmoud Farahmand innrømmer regelbrudd og legger seg helt flat etter å ha stilt spørsmål til statsråder om Solstad-aksjonærer og selve selskapet han eide aksjer i på Stortinget. Ifølge kildene har Farahmand ved to anledninger tatt opp behandlingen av disse aksjonærene i løpet av sitt virke som stortingspolitiker, til tross for at han selv hadde økonomiske interesser knyttet til selskapet det gjelder. Dette utgjør et brudd på de gjeldende reglene for habilitet og aksjehandel for folkevalgte på Stortinget. Sakens alvorlighet understrekes av politikeres egen erkjennelse av feiltrinnet, og situasjonen har vakt oppmerksomhet rundt kontrollen og etterlevelsen av regelverket for politikeres aksjeeierskap og mulige interessekonflikter. Det er foreløpig ikke kjent hvilke konkrete politiske eller administrative konsekvenser regelbruddet vil få for Farahmand utover den offentlige beklagelsen der han opplyser at han legger seg flat. Saken føyer seg inn i en rekke tidligere episoder der norske politikeres aksjehandler og habilitet har blitt satt under lupen av både medier og kontrollorganer, noe som har ført til strengere fokus på å forhindre at folkevalgte blander personlige økonomiske interesser med sin politiske saksbehandling og parlamentariske arbeid.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/marked/stortingspolitiker-fra-hoyre-tatt-for-aksjekjop/2-1-2087492",
+            "title": "Stortingspolitiker fra Høyre tatt for aksjekjøp",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:26:39+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/boers-og-finans/i/Vxqm4J/broet-stortingets-aksjeregler-legger-meg-flat?utm_medium=rss",
+            "title": "Brøt Stortingets aksjeregler: – Legger meg flat",
+            "is_secondary": false,
+            "published_at": "2026-12-11T05:07:45+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://e24.no/i/Vxqm4J?utm_medium=rss",
+            "title": "Brøt Stortingets aksjeregler: – Legger meg flat",
+            "is_secondary": false,
+            "published_at": "2026-12-11T05:38:55+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "db0e7ad2660f5855",
+        "continued_from": null,
+        "headline": "Nscale avviser salgsrykter og finansieringsutfordringer",
+        "ingress": "Nscale avviser blankt rykter om et potensielt salg av Monarch-prosjektet i USA for å skaffe frisk kapital.",
+        "summary": "Det Aker-dominerte selskapet Nscale avviser bestemt rykter som har versert om et potensialt salg av Monarch-prosjektet i USA. Spekulasjonene ble opprinnelig brakt til torvs av Financial Times, som hevdet at styret i selskapet vurderte et slikt salg som en av flere mulige strategiske veier for å skaffe nødvendige penger. Samtidig bekreftes det fra kildene at byggearbeidene i Vest-Virginia for øyeblikket er satt på midlertidig pause, ettersom selskapet jobber aktivt med å sikre den nødvendige finansieringen for å kunne fortsette prosjektet som planlagt. Selskapet står altså fast på at et salg ikke er aktuelt, til tross for at pausen i anleggsarbeidet indikerer at det foreligger økonomiske og finansielle utfordringer som må løses. Situasjonen illustrerer kompleksiteten i store industri- og infrastrukturprosjekter der ekstern finansiering er avgjørende for fremdriften. Det gjenstår å se hvordan Nscale vil løse finansieringsbehovet for anlegget i Vest-Virginia fremover, og om markedet vil slå seg til ro med selskapets avvisning av salgsryktene som ble formidlet i internasjonal næringslivspresse de siste dagene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/marked/nscale/aker/nscale-avviser-salgsrykter/2-1-2087446",
+            "title": "Nscale avviser salgsrykter",
+            "is_secondary": false,
+            "published_at": "2026-12-10T19:52:53+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/naeringsliv/i/Xo8rVW/nscale-avviser-planer-om-salg?utm_medium=rss",
+            "title": "Nscale avviser planer om salg",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:43:44+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "0bb92bb5db4d260c",
+        "continued_from": null,
+        "headline": "Nvidia-sjefen vil begrense Kina-smugling med ny forretningsmodell",
+        "ingress": "Nvidia-sjef Jensen Huang foreslår å leie ut KI-servere for å hindre uønsket Kina-smugling.",
+        "summary": "Under en høring kom Nvidia-sjef Jensen Huang med en uvanlig innrømmelse og foreslo en ny forretningsmodell for å dempe bekymringene rundt teknologi som havner på avveie. Huang ba torsdag Kongressen om unnskyldning og lanserte en plan om å leie ut kunstig intelligens-servere (KI-servere) til regionale skyselskaper i steden for å selge maskinvaren direkte, med mål om å begrense og kontrollere uønsket Kina-smugling av avansert teknologi. Forslaget har imidlertid ikkestøtte fra alle hold, og flere komitémedlemmer har uttrykt skepsis ved å påpeke at sjefen handler altfor sent med sine tiltak. Kritikerne mener at slike initiativer burde kommet mye tidligere for å forhindre lekkasje av sensitiv teknologi til stormakter som er underlagt strenge eksportrestriksjoner. Saken belyser den vedvarende spenningen mellom store teknologiselskaper og amerikanske myndigheter når det gjelder eksportkontroll, nasjonal sikkerhet og global handel med avanserte mikrobrikker og superdatamaskiner. Det gjenstår å se om den foreslåtte utleiemodellen vil bli godkjent eller om den vil bli møtt med enda strengere reguleringer fra politisk hold i USA i tiden som kommer.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "rom_cyber",
+        "secondary_tags": [],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/utenriks/kunstig-intelligens/nvidia/jensen-huang/nvidia-sjefen-vil-begrense-kina-smugling-med-ny-forretningsmodell/2-1-2087477",
+            "title": "Nvidia-sjefen vil begrense Kina-smugling med ny forretningsmodell",
+            "is_secondary": false,
+            "published_at": "2026-12-11T03:00:52+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "a28f3a25181f4e19",
+        "continued_from": null,
+        "headline": "Hertuginne Meghans far nekter straffskyld for overgrepsbilder",
+        "ingress": "Thomas Markle (82) nektet straffskyld i retten og uttaler at han slo en milliardær med vilje.",
+        "summary": "Thomas Markle, som er hertuginne Meghans 82 år gamle far, har i et rettsmøte formelt nektet straffskyld for anklagene om oppbevaring av overgrepsbilder. Saken har vakt oppsikt i internasjonale medier, ikke minst på grunn av familierelasjonen til den britiske kongefamilien, men også som følge av andre oppsiktsvekkende uttalelser fra 80-åringen. For første gang har han nemlig stått frem og fortalt detaljer rundt en hendelse der han slo en milliardær i ansiktet. Ifølge Markle selv var målet bak den fysiske konfrontasjonen å bli anmeldt, og han understreker i intervjuer at han ikke angrer på noe av det han har gjort. Disse utsagnene fremstår som sterke meningsytringer og personlige vurderinger fra hovedpersonen selv, og dekningen bærer preg av å være en blanding av rettslig nyhetsrapportering og subjektive karakteristikker fra Markle. Mens tiltalen om overgrepsbilder håndteres i det ordinære rettssystemet med full nektelse fra tiltalte, fortsetter de personlige utspillene å skape overskrifter i britiske og internasjonale medier. Det er ventet videre rettslige skritt for å avklare anklagene om bildeoppbevaring, mens motivet bak voldshendelsen mot milliardæren forblir et omstridt og mye omtalt tema i offentligheten.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/rampelys/i/KLy0XM/hertuginne-meghans-far-tiltalt-nektet-straffskyld?utm_medium=rss",
+            "title": "Hertuginne Meghans far nekter straffskyld",
+            "is_secondary": false,
+            "published_at": "2026-12-11T02:27:13+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/j3B4r0/hertuginne-meghans-far-nektet-straffskyld-i-rettsmoete?utm_medium=rss",
+            "title": "Hertuginne Meghans far nektet straffskyld i rettsmøte",
+            "is_secondary": false,
+            "published_at": "2026-12-10T23:29:24+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19524434",
+            "title": "Slo milliardær i ansiktet: – Jeg angrer ikke på noe",
+            "is_secondary": false,
+            "published_at": "2026-12-11T02:22:48+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "4afc291eb4d70e43",
+        "continued_from": null,
+        "headline": "Norges Russland-nei stopper to internasjonale tennisturneringer",
+        "ingress": "Norges avvisning av russiske utøvere fører til at to tennisturneringer må avlyses.",
+        "summary": "To internasjonale tennisturneringer som skulle vært arrangert på norsk jord, blir nå tvunget til å avlyses. Årsaken til denne beslutningen er de gjeldende internasjonale reglene som kolliderer med Norges restriktive linje overfor russiske og belarusiske idrettsutøvere. Norges idrettsmyndigheter og særforbund har opprettholdt et nei til deltakelse for utøvere fra disse nasjonene som følge av krigen i Ukraina, noe som gjør det umulig å oppfylle kravene til internasjonale rankingturneringer som krever åpen adgang for alle kvalifiserte spillere i henhold til de globale forbundenes regelverk. Konsekvensen er at tennissporten i Norge mister viktige arrangementer, noe som rammer både rekruttering, profilering og norske utøveres mulighet til å konkurrere på hjemmebane på internasjonalt nivå. Sakene i både VG og Nettavisen peker samlet på at konflikten mellom nasjonale sanksjoner og internasjonale idrettsorganisasjoners regelverk nå direkte går ut over arrangører og spillere i Norge. Det foreligger foreløpig ikke noen løsning på denne betente situasjonen, og så lenge de norske retningslinjene står fast i sin nåværende form, vil det trolig være svært vanskelig å avvikle turneringer med internasjonal status i landet vårt uten at regelverket dispenseres, noe som per i dag fremstår som lite sannsynlig basert på de offisielle føringene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sport",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/sport/i/JnJza8/tennis-norges-russland-nei-stopper-to-proffturneringer?utm_medium=rss",
+            "title": "Tennis: Norges Russland-nei stopper to proffturneringer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:20:31+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/sport/norge-fratas-tennis-turneringer-etter-russland-nei/s/80-95-329399",
+            "title": "Tennis: Norges Russland-nei stopper to proffturneringer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:55:10+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "485340b9ca29dea8",
+        "continued_from": null,
+        "headline": "Strakstiltak og buss for tog på Østlandet",
+        "ingress": "Nye strakstiltak innføres for å avhjelpe det vedvarende togkaoset på Østlandet.",
+        "summary": "Flere medier melder at det innføres strakstiltak på Østlandet for å møte de store utfordringene i jernbanetrafikken. Fra slutten av januar blir det innført buss for tog på hele eller deler av fire utvalgte linjer. Som ledd i arbeidet med å avhjelpe situasjonen, flyttes togmateriell fra strekninger med få reisende over til de mest fulle linjene i regionen. Samtidig meldes det om store konsekvenser for de reisende. Stappfulle tog og et sterkt redusert togtilbud har skapt stor irritasjon og frustrasjon blant publikum. Konduktør Karianne Lilleng forteller at hun opplever denne frustrasjonen på nært hold i sin hverdag, og påpeker at de reisende etter hvert har blitt vant til at kollektivtilbudet ikke fungerer som det skal. Tiltakene er bekreftede grep fra myndigheter og togselskaper for å bedre regulariteten og avlaste de hardest rammede strekningene, mens reaksjonene fra ansatte og passasjerer belyser den krevende situasjonen som har vedvart over tid i togsektoren på Østlandet.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/WmOEPQ/innfoerer-strakstiltak-mot-togkaoset?utm_medium=rss",
+            "title": "Innfører strakstiltak mot togkaoset på Østlandet",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:00:35+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/norge/i/4E19pg/strakstiltak-mot-togkaoset-klare-buss-for-tog-paa-hele-eller-deler-av-fire-linjer?utm_medium=rss",
+            "title": "Strakstiltak mot togkaoset klare: Buss for tog på hele eller deler av fire linjer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:01:23+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19524528",
+            "title": "Strakstiltak mot togkaoset klare: Buss for tog på hele eller deler av fire linjer",
+            "is_secondary": false,
+            "published_at": "2026-12-11T06:04:55+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19514017",
+            "title": "Konduktør om togkaoset: – Blir vant til at ting ikke går som det skal",
+            "is_secondary": false,
+            "published_at": "2026-12-11T05:11:13+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      }
+    ],
+    "generated_at": "2026-12-11T08:49:09.436438+01:00",
+    "edition_date": "2026-12-11",
+    "edition_type": "morning",
+    "source_health": {
+      "status": "degraded",
+      "coverage": {
+        "configured_source_count": 28,
+        "desired_source_count": 40,
+        "checked_source_count": 28,
+        "usable_source_count": 22,
+        "missing_source_count": 18,
+        "failed_source_count": 3,
+        "known_unavailable_source_count": 12,
+        "usable_article_count": 190,
+        "undated_article_count": 6,
+        "future_article_count": 0,
+        "stale_article_count": 10
+      },
+      "sources": [
+        {
+          "source_id": "nrk",
+          "name": "NRK",
+          "url": "https://www.nrk.no/nyheter/siste.rss",
+          "status": "fetch_failed",
+          "attempted_at": "2026-12-11T07:45:16.060832+00:00",
+          "candidate_count": 0,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source_id": "dn",
+          "name": "DN",
+          "url": "https://services.dn.no/api/feed/rss/",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:16.584785+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:26:39+00:00",
+          "earliest_usable_published_at": "2026-12-10T17:03:40+00:00",
+          "latest_usable_published_at": "2026-12-11T06:26:39+00:00",
+          "error": null
+        },
+        {
+          "source_id": "e24",
+          "name": "E24",
+          "url": "https://e24.no/rss2",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:17.249899+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:43:44+00:00",
+          "earliest_usable_published_at": "2026-12-10T13:30:27+00:00",
+          "latest_usable_published_at": "2026-12-11T06:43:44+00:00",
+          "error": null
+        },
+        {
+          "source_id": "vg",
+          "name": "VG",
+          "url": "https://www.vg.no/rss/feed/",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:17.491275+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:54:33+00:00",
+          "earliest_usable_published_at": "2026-12-10T21:28:55+00:00",
+          "latest_usable_published_at": "2026-12-11T06:54:33+00:00",
+          "error": null
+        },
+        {
+          "source_id": "aftenposten",
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:17.873551+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:38:16+00:00",
+          "earliest_usable_published_at": "2026-12-10T19:06:16+00:00",
+          "latest_usable_published_at": "2026-12-11T07:38:16+00:00",
+          "error": null
+        },
+        {
+          "source_id": "tv2",
+          "name": "TV2",
+          "url": "https://www.tv2.no/rss/nyheter/",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:18.124199+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:17:20+00:00",
+          "earliest_usable_published_at": "2026-12-10T16:59:53+00:00",
+          "latest_usable_published_at": "2026-12-11T07:17:20+00:00",
+          "error": null
+        },
+        {
+          "source_id": "nettavisen",
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/service/rich-rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:18.707545+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:39:47+00:00",
+          "earliest_usable_published_at": "2026-12-11T06:03:46+00:00",
+          "latest_usable_published_at": "2026-12-11T07:39:47+00:00",
+          "error": null
+        },
+        {
+          "source_id": "di",
+          "name": "Dagens Industri",
+          "url": "https://www.di.se/rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:19.250504+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:41:34+00:00",
+          "earliest_usable_published_at": "2026-12-11T07:09:44+00:00",
+          "latest_usable_published_at": "2026-12-11T07:41:34+00:00",
+          "error": null
+        },
+        {
+          "source_id": "svd",
+          "name": "Svenska Dagbladet",
+          "url": "https://www.svd.se/feed/articles.rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:19.537873+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:41:45+00:00",
+          "earliest_usable_published_at": "2026-12-11T06:41:33+00:00",
+          "latest_usable_published_at": "2026-12-11T07:41:45+00:00",
+          "error": null
+        },
+        {
+          "source_id": "borsen",
+          "name": "Børsen",
+          "url": "https://borsen.dk/rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:20.040997+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:42:34+00:00",
+          "earliest_usable_published_at": "2026-12-11T05:37:45+00:00",
+          "latest_usable_published_at": "2026-12-11T06:42:34+00:00",
+          "error": null
+        },
+        {
+          "source_id": "politiken",
+          "name": "Politiken",
+          "url": "https://politiken.dk/rss/senestenyt.rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:20.488875+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:09:23+00:00",
+          "earliest_usable_published_at": "2026-12-11T05:23:13+00:00",
+          "latest_usable_published_at": "2026-12-11T07:09:23+00:00",
+          "error": null
+        },
+        {
+          "source_id": "kauppalehti",
+          "name": "Kauppalehti",
+          "url": "https://feeds.kauppalehti.fi/rss/main",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:20.700166+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:33:00+00:00",
+          "earliest_usable_published_at": "2026-12-11T06:15:00+00:00",
+          "latest_usable_published_at": "2026-12-11T07:33:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "hs",
+          "name": "Helsingin Sanomat",
+          "url": "https://www.hs.fi/rss/tuoreimmat.xml",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:20.933757+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:44:00+00:00",
+          "earliest_usable_published_at": "2026-12-11T05:41:00+00:00",
+          "latest_usable_published_at": "2026-12-11T07:44:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "handelsblatt",
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:20.955499+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:35:22+00:00",
+          "earliest_usable_published_at": "2026-12-11T06:39:37+00:00",
+          "latest_usable_published_at": "2026-12-11T07:35:22+00:00",
+          "error": null
+        },
+        {
+          "source_id": "faz",
+          "name": "FAZ",
+          "url": "https://www.faz.net/rss/aktuell/",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:21.004245+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:27:24+00:00",
+          "earliest_usable_published_at": "2026-12-10T20:17:00+00:00",
+          "latest_usable_published_at": "2026-12-11T06:27:24+00:00",
+          "error": null
+        },
+        {
+          "source_id": "ft",
+          "name": "Financial Times",
+          "url": "https://www.ft.com/rss/home",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:21.096393+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T05:00:20+00:00",
+          "earliest_usable_published_at": "2026-12-10T21:51:37+00:00",
+          "latest_usable_published_at": "2026-12-11T05:00:20+00:00",
+          "error": null
+        },
+        {
+          "source_id": "bbc",
+          "name": "BBC",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:21.494913+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:03:06+00:00",
+          "earliest_usable_published_at": "2026-12-10T21:05:53+00:00",
+          "latest_usable_published_at": "2026-12-11T06:03:06+00:00",
+          "error": null
+        },
+        {
+          "source_id": "lemonde",
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/rss/une.xml",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:21.516209+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:15:49+00:00",
+          "earliest_usable_published_at": "2026-12-10T23:41:25+00:00",
+          "latest_usable_published_at": "2026-12-11T07:15:49+00:00",
+          "error": null
+        },
+        {
+          "source_id": "wsj",
+          "name": "Wall Street Journal",
+          "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2026-12-11T07:45:21.541146+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 6,
+          "latest_published_at": "2025-01-27T19:26:00+00:00",
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "nyt",
+          "name": "New York Times",
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:21.558856+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T03:09:44+00:00",
+          "earliest_usable_published_at": "2026-12-10T19:29:13+00:00",
+          "latest_usable_published_at": "2026-12-11T03:09:44+00:00",
+          "error": null
+        },
+        {
+          "source_id": "nikkei",
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/rss/feed/nar",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2026-12-11T07:45:21.574894+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 0,
+          "undated_article_count": 6,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "scmp",
+          "name": "SCMP",
+          "url": "https://www.scmp.com/rss/91/feed",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:21.589344+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:38:41+00:00",
+          "earliest_usable_published_at": "2026-12-11T06:00:12+00:00",
+          "latest_usable_published_at": "2026-12-11T07:38:41+00:00",
+          "error": null
+        },
+        {
+          "source_id": "aljazeera",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:22.108788+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T06:33:16+00:00",
+          "earliest_usable_published_at": "2026-12-11T05:02:53+00:00",
+          "latest_usable_published_at": "2026-12-11T06:33:16+00:00",
+          "error": null
+        },
+        {
+          "source_id": "bloomberg",
+          "name": "Bloomberg",
+          "url": "https://feeds.bloomberg.com/markets/news.rss",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:22.140979+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-11T07:39:43+00:00",
+          "earliest_usable_published_at": "2026-12-10T22:22:23+00:00",
+          "latest_usable_published_at": "2026-12-11T07:39:43+00:00",
+          "error": null
+        },
+        {
+          "source_id": "france24",
+          "name": "France 24",
+          "url": "https://www.france24.com/en/rss",
+          "status": "fetch_failed",
+          "attempted_at": "2026-12-11T07:45:22.215691+00:00",
+          "candidate_count": 0,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source_id": "eu",
+          "name": "EU-kommisjonen",
+          "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+          "status": "current",
+          "attempted_at": "2026-12-11T07:45:22.245772+00:00",
+          "candidate_count": 4,
+          "usable_article_count": 4,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-10T16:49:31+00:00",
+          "earliest_usable_published_at": "2026-12-10T09:41:44+00:00",
+          "latest_usable_published_at": "2026-12-10T16:49:31+00:00",
+          "error": null
+        },
+        {
+          "source_id": "eia",
+          "name": "EIA",
+          "url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2026-12-11T07:45:22.510540+00:00",
+          "candidate_count": 4,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 4,
+          "latest_published_at": "2026-12-09T14:00:00+00:00",
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "esa",
+          "name": "ESA",
+          "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+          "status": "fetch_failed",
+          "attempted_at": "2026-12-11T07:45:22.607350+00:00",
+          "candidate_count": 0,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "known_unavailable_sources": [
+        {
+          "id": "dagbladet",
+          "name": "Dagbladet",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "klassekampen",
+          "name": "Klassekampen",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "abcnyheter",
+          "name": "ABC Nyheter",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters",
+          "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+        },
+        {
+          "id": "ap",
+          "name": "Associated Press",
+          "reason": "Har stengt offentlig RSS (401)"
+        },
+        {
+          "id": "jyllandsposten",
+          "name": "Jyllands-Posten",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "lesechos",
+          "name": "Les Echos",
+          "reason": "Blokkerer automatisert henting (403)"
+        },
+        {
+          "id": "times",
+          "name": "The Times",
+          "reason": "Ikke tilgjengelig uten abonnement"
+        },
+        {
+          "id": "osce",
+          "name": "OSCE",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "iea",
+          "name": "IEA",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "opec",
+          "name": "OPEC",
+          "reason": "Blokkerer automatisert henting"
+        },
+        {
+          "id": "un",
+          "name": "FN",
+          "reason": "Feed ustabil ved verifisering"
+        }
+      ]
+    },
+    "status": {
+      "attempted_at": "2026-12-11T08:45:16.060799+01:00",
+      "source_attempts": [
+        {
+          "source_id": "nrk",
+          "attempted_at": "2026-12-11T07:45:16.060832+00:00"
+        },
+        {
+          "source_id": "dn",
+          "attempted_at": "2026-12-11T07:45:16.584785+00:00"
+        },
+        {
+          "source_id": "e24",
+          "attempted_at": "2026-12-11T07:45:17.249899+00:00"
+        },
+        {
+          "source_id": "vg",
+          "attempted_at": "2026-12-11T07:45:17.491275+00:00"
+        },
+        {
+          "source_id": "aftenposten",
+          "attempted_at": "2026-12-11T07:45:17.873551+00:00"
+        },
+        {
+          "source_id": "tv2",
+          "attempted_at": "2026-12-11T07:45:18.124199+00:00"
+        },
+        {
+          "source_id": "nettavisen",
+          "attempted_at": "2026-12-11T07:45:18.707545+00:00"
+        },
+        {
+          "source_id": "di",
+          "attempted_at": "2026-12-11T07:45:19.250504+00:00"
+        },
+        {
+          "source_id": "svd",
+          "attempted_at": "2026-12-11T07:45:19.537873+00:00"
+        },
+        {
+          "source_id": "borsen",
+          "attempted_at": "2026-12-11T07:45:20.040997+00:00"
+        },
+        {
+          "source_id": "politiken",
+          "attempted_at": "2026-12-11T07:45:20.488875+00:00"
+        },
+        {
+          "source_id": "kauppalehti",
+          "attempted_at": "2026-12-11T07:45:20.700166+00:00"
+        },
+        {
+          "source_id": "hs",
+          "attempted_at": "2026-12-11T07:45:20.933757+00:00"
+        },
+        {
+          "source_id": "handelsblatt",
+          "attempted_at": "2026-12-11T07:45:20.955499+00:00"
+        },
+        {
+          "source_id": "faz",
+          "attempted_at": "2026-12-11T07:45:21.004245+00:00"
+        },
+        {
+          "source_id": "ft",
+          "attempted_at": "2026-12-11T07:45:21.096393+00:00"
+        },
+        {
+          "source_id": "bbc",
+          "attempted_at": "2026-12-11T07:45:21.494913+00:00"
+        },
+        {
+          "source_id": "lemonde",
+          "attempted_at": "2026-12-11T07:45:21.516209+00:00"
+        },
+        {
+          "source_id": "wsj",
+          "attempted_at": "2026-12-11T07:45:21.541146+00:00"
+        },
+        {
+          "source_id": "nyt",
+          "attempted_at": "2026-12-11T07:45:21.558856+00:00"
+        },
+        {
+          "source_id": "nikkei",
+          "attempted_at": "2026-12-11T07:45:21.574894+00:00"
+        },
+        {
+          "source_id": "scmp",
+          "attempted_at": "2026-12-11T07:45:21.589344+00:00"
+        },
+        {
+          "source_id": "aljazeera",
+          "attempted_at": "2026-12-11T07:45:22.108788+00:00"
+        },
+        {
+          "source_id": "bloomberg",
+          "attempted_at": "2026-12-11T07:45:22.140979+00:00"
+        },
+        {
+          "source_id": "france24",
+          "attempted_at": "2026-12-11T07:45:22.215691+00:00"
+        },
+        {
+          "source_id": "eu",
+          "attempted_at": "2026-12-11T07:45:22.245772+00:00"
+        },
+        {
+          "source_id": "eia",
+          "attempted_at": "2026-12-11T07:45:22.510540+00:00"
+        },
+        {
+          "source_id": "esa",
+          "attempted_at": "2026-12-11T07:45:22.607350+00:00"
+        }
+      ],
+      "source_errors": [
+        {
+          "source": "NRK",
+          "error": "HTTP Error 429: Too Many Requests"
+        },
+        {
+          "source": "France 24",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "source": "ESA",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "unavailable_sources": [
+        {
+          "id": "dagbladet",
+          "name": "Dagbladet",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "klassekampen",
+          "name": "Klassekampen",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "abcnyheter",
+          "name": "ABC Nyheter",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters",
+          "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+        },
+        {
+          "id": "ap",
+          "name": "Associated Press",
+          "reason": "Har stengt offentlig RSS (401)"
+        },
+        {
+          "id": "jyllandsposten",
+          "name": "Jyllands-Posten",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "lesechos",
+          "name": "Les Echos",
+          "reason": "Blokkerer automatisert henting (403)"
+        },
+        {
+          "id": "times",
+          "name": "The Times",
+          "reason": "Ikke tilgjengelig uten abonnement"
+        },
+        {
+          "id": "osce",
+          "name": "OSCE",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "iea",
+          "name": "IEA",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "opec",
+          "name": "OPEC",
+          "reason": "Blokkerer automatisert henting"
+        },
+        {
+          "id": "un",
+          "name": "FN",
+          "reason": "Feed ustabil ved verifisering"
+        }
+      ],
+      "source_health": {
+        "status": "degraded",
+        "coverage": {
+          "configured_source_count": 28,
+          "desired_source_count": 40,
+          "checked_source_count": 28,
+          "usable_source_count": 22,
+          "missing_source_count": 18,
+          "failed_source_count": 3,
+          "known_unavailable_source_count": 12,
+          "usable_article_count": 190,
+          "undated_article_count": 6,
+          "future_article_count": 0,
+          "stale_article_count": 10
+        },
+        "sources": [
+          {
+            "source_id": "nrk",
+            "name": "NRK",
+            "url": "https://www.nrk.no/nyheter/siste.rss",
+            "status": "fetch_failed",
+            "attempted_at": "2026-12-11T07:45:16.060832+00:00",
+            "candidate_count": 0,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": "HTTP Error 429: Too Many Requests"
+          },
+          {
+            "source_id": "dn",
+            "name": "DN",
+            "url": "https://services.dn.no/api/feed/rss/",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:16.584785+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:26:39+00:00",
+            "earliest_usable_published_at": "2026-12-10T17:03:40+00:00",
+            "latest_usable_published_at": "2026-12-11T06:26:39+00:00",
+            "error": null
+          },
+          {
+            "source_id": "e24",
+            "name": "E24",
+            "url": "https://e24.no/rss2",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:17.249899+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:43:44+00:00",
+            "earliest_usable_published_at": "2026-12-10T13:30:27+00:00",
+            "latest_usable_published_at": "2026-12-11T06:43:44+00:00",
+            "error": null
+          },
+          {
+            "source_id": "vg",
+            "name": "VG",
+            "url": "https://www.vg.no/rss/feed/",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:17.491275+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:54:33+00:00",
+            "earliest_usable_published_at": "2026-12-10T21:28:55+00:00",
+            "latest_usable_published_at": "2026-12-11T06:54:33+00:00",
+            "error": null
+          },
+          {
+            "source_id": "aftenposten",
+            "name": "Aftenposten",
+            "url": "https://www.aftenposten.no/rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:17.873551+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:38:16+00:00",
+            "earliest_usable_published_at": "2026-12-10T19:06:16+00:00",
+            "latest_usable_published_at": "2026-12-11T07:38:16+00:00",
+            "error": null
+          },
+          {
+            "source_id": "tv2",
+            "name": "TV2",
+            "url": "https://www.tv2.no/rss/nyheter/",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:18.124199+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:17:20+00:00",
+            "earliest_usable_published_at": "2026-12-10T16:59:53+00:00",
+            "latest_usable_published_at": "2026-12-11T07:17:20+00:00",
+            "error": null
+          },
+          {
+            "source_id": "nettavisen",
+            "name": "Nettavisen",
+            "url": "https://www.nettavisen.no/service/rich-rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:18.707545+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:39:47+00:00",
+            "earliest_usable_published_at": "2026-12-11T06:03:46+00:00",
+            "latest_usable_published_at": "2026-12-11T07:39:47+00:00",
+            "error": null
+          },
+          {
+            "source_id": "di",
+            "name": "Dagens Industri",
+            "url": "https://www.di.se/rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:19.250504+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:41:34+00:00",
+            "earliest_usable_published_at": "2026-12-11T07:09:44+00:00",
+            "latest_usable_published_at": "2026-12-11T07:41:34+00:00",
+            "error": null
+          },
+          {
+            "source_id": "svd",
+            "name": "Svenska Dagbladet",
+            "url": "https://www.svd.se/feed/articles.rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:19.537873+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:41:45+00:00",
+            "earliest_usable_published_at": "2026-12-11T06:41:33+00:00",
+            "latest_usable_published_at": "2026-12-11T07:41:45+00:00",
+            "error": null
+          },
+          {
+            "source_id": "borsen",
+            "name": "Børsen",
+            "url": "https://borsen.dk/rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:20.040997+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:42:34+00:00",
+            "earliest_usable_published_at": "2026-12-11T05:37:45+00:00",
+            "latest_usable_published_at": "2026-12-11T06:42:34+00:00",
+            "error": null
+          },
+          {
+            "source_id": "politiken",
+            "name": "Politiken",
+            "url": "https://politiken.dk/rss/senestenyt.rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:20.488875+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:09:23+00:00",
+            "earliest_usable_published_at": "2026-12-11T05:23:13+00:00",
+            "latest_usable_published_at": "2026-12-11T07:09:23+00:00",
+            "error": null
+          },
+          {
+            "source_id": "kauppalehti",
+            "name": "Kauppalehti",
+            "url": "https://feeds.kauppalehti.fi/rss/main",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:20.700166+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:33:00+00:00",
+            "earliest_usable_published_at": "2026-12-11T06:15:00+00:00",
+            "latest_usable_published_at": "2026-12-11T07:33:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "hs",
+            "name": "Helsingin Sanomat",
+            "url": "https://www.hs.fi/rss/tuoreimmat.xml",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:20.933757+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:44:00+00:00",
+            "earliest_usable_published_at": "2026-12-11T05:41:00+00:00",
+            "latest_usable_published_at": "2026-12-11T07:44:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "handelsblatt",
+            "name": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:20.955499+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:35:22+00:00",
+            "earliest_usable_published_at": "2026-12-11T06:39:37+00:00",
+            "latest_usable_published_at": "2026-12-11T07:35:22+00:00",
+            "error": null
+          },
+          {
+            "source_id": "faz",
+            "name": "FAZ",
+            "url": "https://www.faz.net/rss/aktuell/",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:21.004245+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:27:24+00:00",
+            "earliest_usable_published_at": "2026-12-10T20:17:00+00:00",
+            "latest_usable_published_at": "2026-12-11T06:27:24+00:00",
+            "error": null
+          },
+          {
+            "source_id": "ft",
+            "name": "Financial Times",
+            "url": "https://www.ft.com/rss/home",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:21.096393+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T05:00:20+00:00",
+            "earliest_usable_published_at": "2026-12-10T21:51:37+00:00",
+            "latest_usable_published_at": "2026-12-11T05:00:20+00:00",
+            "error": null
+          },
+          {
+            "source_id": "bbc",
+            "name": "BBC",
+            "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:21.494913+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:03:06+00:00",
+            "earliest_usable_published_at": "2026-12-10T21:05:53+00:00",
+            "latest_usable_published_at": "2026-12-11T06:03:06+00:00",
+            "error": null
+          },
+          {
+            "source_id": "lemonde",
+            "name": "Le Monde",
+            "url": "https://www.lemonde.fr/rss/une.xml",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:21.516209+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:15:49+00:00",
+            "earliest_usable_published_at": "2026-12-10T23:41:25+00:00",
+            "latest_usable_published_at": "2026-12-11T07:15:49+00:00",
+            "error": null
+          },
+          {
+            "source_id": "wsj",
+            "name": "Wall Street Journal",
+            "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2026-12-11T07:45:21.541146+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 6,
+            "latest_published_at": "2025-01-27T19:26:00+00:00",
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "nyt",
+            "name": "New York Times",
+            "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:21.558856+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T03:09:44+00:00",
+            "earliest_usable_published_at": "2026-12-10T19:29:13+00:00",
+            "latest_usable_published_at": "2026-12-11T03:09:44+00:00",
+            "error": null
+          },
+          {
+            "source_id": "nikkei",
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/rss/feed/nar",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2026-12-11T07:45:21.574894+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 0,
+            "undated_article_count": 6,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "scmp",
+            "name": "SCMP",
+            "url": "https://www.scmp.com/rss/91/feed",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:21.589344+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:38:41+00:00",
+            "earliest_usable_published_at": "2026-12-11T06:00:12+00:00",
+            "latest_usable_published_at": "2026-12-11T07:38:41+00:00",
+            "error": null
+          },
+          {
+            "source_id": "aljazeera",
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/xml/rss/all.xml",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:22.108788+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T06:33:16+00:00",
+            "earliest_usable_published_at": "2026-12-11T05:02:53+00:00",
+            "latest_usable_published_at": "2026-12-11T06:33:16+00:00",
+            "error": null
+          },
+          {
+            "source_id": "bloomberg",
+            "name": "Bloomberg",
+            "url": "https://feeds.bloomberg.com/markets/news.rss",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:22.140979+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-11T07:39:43+00:00",
+            "earliest_usable_published_at": "2026-12-10T22:22:23+00:00",
+            "latest_usable_published_at": "2026-12-11T07:39:43+00:00",
+            "error": null
+          },
+          {
+            "source_id": "france24",
+            "name": "France 24",
+            "url": "https://www.france24.com/en/rss",
+            "status": "fetch_failed",
+            "attempted_at": "2026-12-11T07:45:22.215691+00:00",
+            "candidate_count": 0,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": "HTTP Error 403: Forbidden"
+          },
+          {
+            "source_id": "eu",
+            "name": "EU-kommisjonen",
+            "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+            "status": "current",
+            "attempted_at": "2026-12-11T07:45:22.245772+00:00",
+            "candidate_count": 4,
+            "usable_article_count": 4,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-10T16:49:31+00:00",
+            "earliest_usable_published_at": "2026-12-10T09:41:44+00:00",
+            "latest_usable_published_at": "2026-12-10T16:49:31+00:00",
+            "error": null
+          },
+          {
+            "source_id": "eia",
+            "name": "EIA",
+            "url": "https://www.eia.gov/rss/todayinenergy.xml",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2026-12-11T07:45:22.510540+00:00",
+            "candidate_count": 4,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 4,
+            "latest_published_at": "2026-12-09T14:00:00+00:00",
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "esa",
+            "name": "ESA",
+            "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+            "status": "fetch_failed",
+            "attempted_at": "2026-12-11T07:45:22.607350+00:00",
+            "candidate_count": 0,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "known_unavailable_sources": [
+          {
+            "id": "dagbladet",
+            "name": "Dagbladet",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "klassekampen",
+            "name": "Klassekampen",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "abcnyheter",
+            "name": "ABC Nyheter",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "reuters",
+            "name": "Reuters",
+            "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+          },
+          {
+            "id": "ap",
+            "name": "Associated Press",
+            "reason": "Har stengt offentlig RSS (401)"
+          },
+          {
+            "id": "jyllandsposten",
+            "name": "Jyllands-Posten",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "lesechos",
+            "name": "Les Echos",
+            "reason": "Blokkerer automatisert henting (403)"
+          },
+          {
+            "id": "times",
+            "name": "The Times",
+            "reason": "Ikke tilgjengelig uten abonnement"
+          },
+          {
+            "id": "osce",
+            "name": "OSCE",
+            "reason": "Ingen fungerende RSS-feed"
+          },
+          {
+            "id": "iea",
+            "name": "IEA",
+            "reason": "Ingen fungerende RSS-feed"
+          },
+          {
+            "id": "opec",
+            "name": "OPEC",
+            "reason": "Blokkerer automatisert henting"
+          },
+          {
+            "id": "un",
+            "name": "FN",
+            "reason": "Feed ustabil ved verifisering"
+          }
+        ]
+      },
+      "dropped_count": 52,
+      "drop_reasons": [
+        "summary_out_of_range",
+        "summary_out_of_range",
+        "summary_out_of_range",
+        "summary_out_of_range",
+        "summary_out_of_range"
+      ]
+    }
+  }
+}
