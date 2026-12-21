@@ -1,0 +1,1999 @@
+{
+  "date": "2026-12-21",
+  "evening": {
+    "stories": [
+      {
+        "story_id": "f0c41db7fa8d2026",
+        "continued_from": null,
+        "headline": "Omfattende strømbrudd i ukrainske regioner etter angrep",
+        "ingress": "Russiske angrep har rammet strømforsyningen i Sumy og Ternopil.",
+        "summary": "Det statlige ukrainske energiselskapet Ukrenergo melder at russiske angrep har ført til omfattende strømbrudd i regionene Sumy og Ternopil. Angrepene rammer den kritiske infrastrukturen i landet, noe som skaper betydelige utfordringer for sivilbefolkningen i de berørte områdene. Det foreligger foreløpig ikke fullstendige oversikter over hvor lang tid det vil ta å gjenopprette strømforsyningen, men arbeidet med utbedringer pågår der sikkerhetssituasjonen tillater det. Slike angrep mot energiinstallasjoner har vært en gjentakende strategi gjennom konflikten, og de har som formål å svekke den sivile infrastrukturen og samfunnsfunksjonene i Ukraina. Lokale myndigheter og energiarbeidere jobber på spreng for å sikre midlertidige løsninger der det er mulig, men situasjonen forblir krevende for de som rammes av strømbruddene i den kalde perioden. Det understrekes fra offisielt hold at situasjonen følges nøye, og at beboere oppfordres til å vise tålmodighet mens reparasjonsarbeidet pågår.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/stromlost-i-flere-ukrainske-regioner-1.18097970",
+            "title": "Strømløst i flere ukrainske regioner",
+            "is_secondary": false,
+            "published_at": "2026-12-21T16:06:55+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "719367f7d3399498",
+        "continued_from": null,
+        "headline": "Sju nye krefttyper tas inn på yrkessykdomslisten",
+        "ingress": "Fra 2027 inkluderes sju kreftformer for brann- og feieryrket på yrkessykdomslista.",
+        "summary": "Regjeringen har besluttet at sju kreftformer som kan ramme ansatte i brann- og feieryrket, blir tatt inn på den offisielle yrkessykdomslisten fra 1. januar 2027. Yrkessykdomslista er en forskrift som definerer hvilke sykdommer som kan gi rett til yrkesskadeerstatning, forutsatt at det påvises en klar årsakssammenheng mellom selve sykdommen og yrkeseksponeringen over tid. Endringen markerer en viktig anerkjennelse av de helsemessige risikoene disse yrkesgruppene utsettes for gjennom sitt arbeid med farlige stoffer og røyk. Samtidig har beslutningen utløst politisk debatt. SVs Kirsti Bergstø påpeker i en vurdering at det fortsatt er et merkbart mangfold av kreftformer som rammer kvinnelige arbeidstakere, som ennå ikke har fått den samme plasseringen på listene. Dette viser at det gjenstår politisk arbeid for å sikre et mer helhetlig regelverk som også fanger opp kvinne dominerte yrker med tilsvarende helserisiko. Organisasjoner og fagforeninger har lenge kjempet for en utvidelse av listen, og den kommende endringen blir sett på som et skritt i riktig retning for bedre rettssikkerhet og erstatningsvern for berørte arbeidstakere som blir syke av jobben sin.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/kreft-i-brann--og-feieryrkene-inn-pa-yrkessykdomsliste-1.18097935",
+            "title": "Kreft i brann- og feieryrkene inn på yrkessykdomsliste",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:10:37+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/norge/i/Br3d8l/sju-nye-krefttyper-oppfoeres-paa-yrkessykdomslista?utm_medium=rss",
+            "title": "Sju nye krefttyper oppføres på yrkessykdomslista",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:43:38+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19557256",
+            "title": "Sju nye krefttyper oppføres på yrkessykdomslista",
+            "is_secondary": false,
+            "published_at": "2026-12-21T16:32:50+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "1b991e0dedda08ff",
+        "continued_from": null,
+        "headline": "Kan demokratier konkurrere med Kinas KI-utvikling?",
+        "ingress": "En analyse av Kinas langsiktige og faste strategi for kunstig intelligens.",
+        "summary": "I en kommentar- og debattpreget sak løftes det fram et kritisk spørsmål om hvorvidt demokratiske samfunn har evnen til å konkurrere med Kinas hastighet innen utvikling av kunstig intelligens, ofte omtalt som Chinaspeed. Mens den offentlige debatten i vestlige land i stor grad har kretset rundt dagligdagse chatboter, produktivitetsverktøy og kortsiktige reguleringer, peker kilden på at Kinas overordnede nasjonale KI-plan har ligget fast over flere år. Dette gir landet en strategisk fordel gjennom langsiktig statlig styring, målrettede investeringer og en evne til å gjennomføre store teknologiske løft uten de samme politiske omveltningene som man ser i demokratier. Det vurderes at vestlige land risikerer å bli akterutseilt dersom man ikke klarer å samle seg om en mer helhetlig og offensiv industripolitikk på feltet. Analysen fremhever at tempoet i den globale teknologikappløpet krever en annen type handlekraft fra vestlige myndigheter og teknologiselskaper enn det som er tilfellet i dag, hvor fragmenterte initiativer og debatter om etikk ofte senker fremdriften i forhold til autoritete regimer som kan handle raskere og mer samlet.",
+        "content_type": "analyse_redaksjonell",
+        "content_group": "redaksjonelt",
+        "main_category": "geopolitikk",
+        "secondary_tags": [
+          "rom_cyber"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/teknologi/i/vkAjkV/kan-demokratier-konkurrere-med-ki-paa-chinaspeed?utm_medium=rss",
+            "title": "Kan demokratier konkurrere med KI på Chinaspeed?",
+            "is_secondary": false,
+            "published_at": "2026-12-21T05:39:44+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "747bafd061ba2d2e",
+        "continued_from": null,
+        "headline": "Byggeuhell rammet Nscale-prosjekt like før stans",
+        "ingress": "Konstruksjonsdeler raste sammen under det krisemerkede prosjektet i USA.",
+        "summary": "Ifølge opplysninger fra Financial Times har det funnet sted et byggeuhell på det omstridte Nscale-prosjektet i USA. Hendingen skjedde like før hele byggeprosjektet ble midlertidig stanset på grunn av akutt pengemangel, og rapportene viser at en del av konstruksjonen raste sammen. Prosjektet har vært preget av store finansielle utfordringer, og kollapsen av bygningsmassen føyer seg inn i rekken av problemer for den uheldige utbyggingen. Det er foreløpig ikke meldt om alvorlige personskader i forbindelse med raset, men hendelsen kaster et ufordelaktig lys over prosjektets styring og gjennomføringsevne i en allerede kritisk fase preget av økonomisk usikkerhet. Finansielle analytikere og involverte parter følger situasjonen tett for å vurdere de videre konsekvensene av både byggeuhellet og den totale stansen i arbeidet. Det gjenstår å se om prosjektet vil klare å hente inn ny finansiering som kan rette opp skadene og gjenoppta anleggsarbeidet, eller om hendelsen markerer slutten for den nåværende formen på utbyggingen i USA.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [
+          "rom_cyber"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/boers-og-finans/i/3B6z4L/ft-byggeuhell-paa-nscale-prosjektet-i-usa?utm_medium=rss",
+            "title": "FT: Byggeuhell på Nscale-prosjektet i USA",
+            "is_secondary": false,
+            "published_at": "2026-12-21T06:23:26+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "50d1e247278fb350",
+        "continued_from": null,
+        "headline": "Svensk Bank-ID ute av drift etter dataangrep",
+        "ingress": "Sveriges versjon av Bank-ID rammet av et dataangrep midt i førjulshandelen.",
+        "summary": "Den svenske befolkningens digitale ID-løsning, Bank-ID, har blitt rammet av et omfattende driftsstans midt under den intense førjulshandelen. Årsaken til utfallene er bekreftet å være et dataangrep rettet mot systemet. Dette har skapt store problemer for både forbrukere som forsøker å gjennomføre betalinger og nettlesing, samt for bedrifter som er avhengige av den digitale verifiseringen for å gjennomføre transaksjoner i en av årets viktigste salgsperioder. Tekniske team arbeider på spreng med å avverge angrepet, sikre infrastrukturen og få tjenestene opp igjen så raskt som overhode mulig. Hendelsen viser sårbarheten i kritiske digitale fellesfunksjoner når de utsettes for målrettede digitale trusler. Myndigheter og leverandører samarbeider for å begrense skadeomfanget og gjenopprette normal drift, men situasjonen har ført til betydelig frustrasjon blant brukere som opplever at digitale tjenester svikter når de trengs som mest. Sikkerhetseksperter peker på at slike angrep mot digitale ID-er understreker behovet for robuste sikringstiltak og beredskap mot fremtidige digitale trusler i finanssektoren.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "nordisk_politikk",
+        "secondary_tags": [
+          "rom_cyber"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/qORXdL/svensk-bank-id-nede-utsatt-for-dataangrep?utm_medium=rss",
+            "title": "Svensk Bank-ID nede – utsatt for dataangrep",
+            "is_secondary": false,
+            "published_at": "2026-12-21T13:39:21+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "d0af992d010efd23",
+        "continued_from": null,
+        "headline": "Global datalekkasje rammer Ikea og norske kunder",
+        "ingress": "Datainnbrudd hos underleverandør berører Ikea-kunder over hele verden.",
+        "summary": "Møbelgiganten Ikea har blitt rammet av en global datalekkasje etter at programvareselskapet Yotpo, som leverer tjenester til selskapet, har vært utsatt for et datainnbrudd. Hendelsen berører kunder over hele verden, og norske kunder er blant dem som har fått sine opplysninger kompromittert. Administrerende direktør Tomer Tagrin i Yotpo opplyser at datainnbruddet, avhengig av den aktuelle nettbutikken, kan omfatte kundenes fulle navn, e-postadresser, telefonnumre samt detaljer om bestillinger og kjøpte produkter. TV2 melder at verken Ikea eller leverandøren foreløpig har full oversikt over nøyaktig hvor mange enkeltpersoner som faktisk er rammet av lekkasjen. Selskapene jobber nå med å kartlegge omfanget av datainnbruddet og varsle de berørte partene i tråd med gjeldende personvernregler. Hendelsen understreker den sårbarheten som ligger i at store detaljhandelsforetak er avhengige av eksterne tjenesteleverandører for sin digitale infrastruktur. Eksperter minner om at berørte kunder bør være ekstra oppmerksomme på potensielle svindelforsøk i form av phishing-epost eller mistenkelige henvendelser som utnytter opplysningene som har kommet på avveie i kjølvannet av denne globale hendelsen.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "rom_cyber",
+        "secondary_tags": [],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865",
+            "title": "Ikea rammet av datalekkasje",
+            "is_secondary": false,
+            "published_at": "2026-12-21T06:18:34+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19555116",
+            "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+            "is_secondary": false,
+            "published_at": "2026-12-21T05:46:36+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "cd79c411e6b22fa9",
+        "continued_from": null,
+        "headline": "Ektemann dømt til livstid for overgrep",
+        "ingress": "En britisk mann er dømt til livstid i fengsel for å ha dopet ned og voldtatt sin ektefelle Joanne Young over en periode på tretten år, samt solgt henne til andre menn.",
+        "summary": "En britisk mann er i en domstol dømt til fengsel på livstid etter å ha blitt funnet skyldig i å ha dopet ned og forgrepet seg på sin ektefelle, Joanne Young, over en tidsperiode på tretten år. Rettssaken og dommen har vakt oppsikt, da det kom fram under sakens behandling at ektemannen i tillegg til egne overgrep solgte henne til andre menn som også voldtok henne. Saken har blitt bredt omtalt i medier som NRK, VG og Aftenposten, der det bekreftes at dommen nå har falt. Det foreligger ikke opplysninger om en eventuell anke i de foreliggende kildene, og sakens alvorlige karakter har blitt fremhevet i samtlige omtaler. Dommen slår fast alvoret i handlingene som har pågått uforstyrret i over et decennium, og setter et foreløpig punktum for en av de mest grove overgrepssakene som har rystet offentlighetens søkelys i Storbritannia den senere tiden. Ektemannens handlinger blir av mediene beskrevet som systematisk utnyttelse av ektefellen over år.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/joanne-youngs-ektemann-domt-til-livstid-i-fengsel-1.18097952",
+            "title": "Joanne Youngs ektemann dømt til livstid i fengsel",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:52:57+00:00"
+          },
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/7P5Q2K/straffeutmaaling-i-overgrepssaken-mot-joanne-young?utm_medium=rss",
+            "title": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:53:23+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/Ebw5G3/livsvarig-fengsel-for-britisk-mann-som-forgrep-seg-paa-ektefellen-i-en-aarrekke?utm_medium=rss",
+            "title": "Livsvarig fengsel for britisk mann som forgrep seg på ektefellen i en årrekke",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:53:01+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "0aeebc7ee379272d",
+        "continued_from": null,
+        "headline": "Braathen kjemper for fjerde strake seier",
+        "ingress": "Lucas Pinheiro Braathen jakter sin fjerde strake seier i slalåm i Alta, med to andre nordmenn på skuddhold.",
+        "summary": "Lucas Pinheiro Braathen er i en posisjon hvor han kan sikre seg sin fjerde strake seier i slalåmrennet som arrangeres i Alta. Ifølge VG er den 26 år gamle utøveren i tetsjiktet, men han utfordres av konkurrenter. Blant annet befinner det seg to andre norske utøvere på skuddhold bak ham i feltet, noe som åpner for en spennende fortsettelse av rennet. Kildene gir foreløpig et knapt innblikk, men slår fast at Braathen har vist sterk form i slalåmbakken og har gode muligheter til å innkassere nok en triumf dersom han holder ledelsen og unngår feil i finaleomgangen. Konkurransen følges tett av sportsredaksjonene, og spenningen er knyttet til om de øvrige norske deltakerne klarer å tette luken opp til teten og kjempe om pallplasseringene når alt skal avgjøres i løpet av kort tid i Alta.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sport",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
+            "title": "Braathen jakter sin fjerde strake seier – to nordmenn på skuddhold",
+            "is_secondary": false,
+            "published_at": "2026-12-21T17:17:37+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "dc329705fb00e678",
+        "continued_from": null,
+        "headline": "Kritikk mot Sverre Diesens sikkerhetspolitiske analysen",
+        "ingress": "Dagens Næringsliv vurderer Sverre Diesens utspill om USAs sikkerhetspolitikk som spekulative og trolig feilaktige.",
+        "summary": "Denne artikkelen utgjør en kommentar- eller debattvinklet vurdering fra Dagens Næringsliv, og presenterer ikke nøytral nyhetsrapportering. Innholdet retter kritikk mot Sverre Diesen og hans nylige uttalelser. Ifølge avisen fremstår Diesens påstander om USAs sikkerhetspolitikk overfor Europa som spekulative, og de blir betegnet som antagelig feilaktige. Kommentatoren drøfter de storpolitiske implikasjonene og argumenterer for at Diesens virkelighetsforståelse på dette området ikke holder mål når man gransker den faktiske amerikanske strategien overfor europeiske allierte. Det understrekes i analysen at slike analyser kan tegne et misvisende bilde av det transatlantiske sikkerhetssamarbeidet i en urolig tid. Det dreier seg her om en meningsytring og faglig uenighet rundt forsvarspolitikk snarere enn en tradisjonell nyhetshendelse, og leseren bes merke seg at vurderingen representerer avisens syn på saken slik det fremkommer gjennom spaltene deres.",
+        "content_type": "kommentar",
+        "content_group": "kommentar_debatt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/innlegg/sikkerhetspolitikk/elbridge-colby/sverre-diesen/diesen-over-alle-stovleskaft/2-1-2091026",
+            "title": "Diesen over alle støvleskaft",
+            "is_secondary": false,
+            "published_at": "2026-12-21T17:00:44+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": "Kommentarstoff – ikke selvstendig redaksjonell bekreftelse."
+      },
+      {
+        "story_id": "4e56be152cf68028",
+        "continued_from": null,
+        "headline": "Røabadet åpner igjen etter politisk strid",
+        "ingress": "Oslo kommune er enige med eierne, og det omstridte Røabadet åpner for publikum igjen mandag før jul.",
+        "summary": "Det omstridte Røabadet i Oslo gjør seg klart til å åpne dørene for publikum igjen mandag, etter en lengre periode preget av krangel og dyp uenighet mellom Oslo kommune og badets eiere. Partene har omsider kommet til en midlertidig avtale som gjør gjenåpningen mulig like før jul. Saken har hatt store politiske ringvirkninger i hovedstaden. Blant annet førte den opphetede situasjonen og bråket rundt håndteringen av Røabadet til at byutviklingsbyråd Anita Leirvik North, som representerer Høyre, valgte å gå av fra sin post. Gjenåpningen betyr at innbyggerne igjen kan benytte seg av fasilitetene, selv om den midlertidige avtalen vitner om at ikke alle langeffekter og permanente løsninger er endelig avklart mellom partene. Det gjenstår å se hvordan det videre samarbeidet vil utarte seg når den midlertidige avtalen skal revurderes, men for øyeblikket er altså konklusjon at badet slår opp portene som planlagt i tråd med den ferske enigheten mellom eierne og kommunen.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/kM31aB/roeabadet-aapner-til-jul?utm_medium=rss",
+            "title": "Røabadet åpner til jul",
+            "is_secondary": false,
+            "published_at": "2026-12-21T16:08:25+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/oslo/i/vkO3pj/roeabadet-aapner-igjen-for-publikum-etter-avtale-med-oslo-kommune?utm_medium=rss",
+            "title": "Det omstridte Røabadet åpner dørene for publikum igjen mandag",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:00:00+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "5b8c5ea44c2ad99f",
+        "continued_from": null,
+        "headline": "Vesten handlet billig, men Kina vant strategisk makt",
+        "ingress": "Aftenposten analyserer hvordan Vestens jakt på billige varer ga Kina en langt mer verdifull posisjon.",
+        "summary": "Teksten er en analyse fra Aftenposten som belyser den globale handelsutviklingen over flere tiår. Avisen argumenterer for at Vesten i lang tid prioriterte kortsiktige gevinster ved å hente billige varer fra Kina, og lot kineserne overta en stadig større del av produksjonen for alt det vestlige samfunnet trengte. Ifølge analysen var dette et strategisk feilgrep som ga Kina noe som var langt mer verdifullt enn ren profitt, nemlig industriell makt, teknologisk forsprang og økt geopolitisk innflytelse i verdenssamfunnet. Dette er en meningsbærende vurdering av økonomiske og politiske strukturer, og må leses som en kommentar til globaliseringens konsekvenser snarere enn en tradisjonell nyhetsrapport om en enkeltstående hendelse. Analysen peker på at de vestlige landene i etterpåklokskapens lys har blitt for avhengige av kinesisk produksjonskapasitet, noe som nå skaper hodebry for politikere og næringslivsledere som forsøker å bygge opp igjen egen beredskap og sikre forsyningslinjene i en stadig mer spent geopolitisk situasjon.",
+        "content_type": "analyse_redaksjonell",
+        "content_group": "redaksjonelt",
+        "main_category": "geopolitikk",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/Ebwoql/vi-ville-ha-billige-varer-kina-fikk-noe-langt-mer-verdifullt?utm_medium=rss",
+            "title": "Vi ville ha billige varer. Kina fikk noe langt mer verdifullt.",
+            "is_secondary": false,
+            "published_at": "2026-12-21T17:50:45+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "d2a6f725a12a7288",
+        "continued_from": null,
+        "headline": "Petter Stordalen vant skattestrid i Høyesterett",
+        "ingress": "Petter Stordalen og Strawberry har vunnet over Skatteetaten i Høyesterett i en sak som startet i 2015.",
+        "summary": "Hotellkongen Petter Stordalen og hans selskap Strawberry har nåseiret over Skatteetaten i en langvarig skattestrid som har versert i det norske rettssystemet siden 2015. Høyesterett har kommet fram til en avgjørelse som gir Stordalen fullt medhold i saken som i hovedsak har handlet om skattefradrag for hotellselskapene. I dommen slås det fast at selskapene har vunnet saken fullstendig. I tillegg til å tape selve substansen i tvisten, er Skatteetaten av Høyesterett blitt dømt til å dekke Strawberrys saksomkostninger, som beløper seg til 460 000 kroner. Saken har vakt stor oppmerksomhet i næringslivet og er blitt dekket av en rekke medier, herunder NRK, E24, Dagens Næringsliv, Aftenposten og TV 2. Dommens konklusjon setter et endelig punktum for den årelange konflikten mellom hotellimperiet og norske skattemyndigheter, og gir avklaring på det prinsipielle spørsmålet om skattefradragene som har vært kjernen i uenigheten. Stordalens advokater og medarbeidere har uttrykt tilfredshet med at Høyesterett har gitt dem medhold på alle vesentlige punkter etter en grundig og svært langvarig juridkelig prosess gjennom flere rettsinstanser.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [
+          "norsk_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/e24_-petter-stordalen-vant-over-skatteetaten-i-hoyesterett-1.18097959",
+            "title": "E24: Petter Stordalen vant over Skatteetaten i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:09:00+00:00"
+          },
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/jus/petter-stordalen/petter-stordalen-vant-over-skatteetaten-i-hoyesterett/2-1-2092246",
+            "title": "Petter Stordalen vant over Skatteetaten i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:11:38+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/naeringsliv/i/kM3Xoa/stordalen-seier-i-hoeyesterett?utm_medium=rss",
+            "title": "Stordalen-seier i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:02:34+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://e24.no/i/kM3Xoa?utm_medium=rss",
+            "title": "Stordalen-seier i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:02:36+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19557128",
+            "title": "Vant mot Skatteetaten i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:29:50+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 5,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      }
+    ],
+    "displayed_stories": [
+      {
+        "story_id": "f0c41db7fa8d2026",
+        "continued_from": null,
+        "headline": "Omfattende strømbrudd i ukrainske regioner etter angrep",
+        "ingress": "Russiske angrep har rammet strømforsyningen i Sumy og Ternopil.",
+        "summary": "Det statlige ukrainske energiselskapet Ukrenergo melder at russiske angrep har ført til omfattende strømbrudd i regionene Sumy og Ternopil. Angrepene rammer den kritiske infrastrukturen i landet, noe som skaper betydelige utfordringer for sivilbefolkningen i de berørte områdene. Det foreligger foreløpig ikke fullstendige oversikter over hvor lang tid det vil ta å gjenopprette strømforsyningen, men arbeidet med utbedringer pågår der sikkerhetssituasjonen tillater det. Slike angrep mot energiinstallasjoner har vært en gjentakende strategi gjennom konflikten, og de har som formål å svekke den sivile infrastrukturen og samfunnsfunksjonene i Ukraina. Lokale myndigheter og energiarbeidere jobber på spreng for å sikre midlertidige løsninger der det er mulig, men situasjonen forblir krevende for de som rammes av strømbruddene i den kalde perioden. Det understrekes fra offisielt hold at situasjonen følges nøye, og at beboere oppfordres til å vise tålmodighet mens reparasjonsarbeidet pågår.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/stromlost-i-flere-ukrainske-regioner-1.18097970",
+            "title": "Strømløst i flere ukrainske regioner",
+            "is_secondary": false,
+            "published_at": "2026-12-21T16:06:55+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "719367f7d3399498",
+        "continued_from": null,
+        "headline": "Sju nye krefttyper tas inn på yrkessykdomslisten",
+        "ingress": "Fra 2027 inkluderes sju kreftformer for brann- og feieryrket på yrkessykdomslista.",
+        "summary": "Regjeringen har besluttet at sju kreftformer som kan ramme ansatte i brann- og feieryrket, blir tatt inn på den offisielle yrkessykdomslisten fra 1. januar 2027. Yrkessykdomslista er en forskrift som definerer hvilke sykdommer som kan gi rett til yrkesskadeerstatning, forutsatt at det påvises en klar årsakssammenheng mellom selve sykdommen og yrkeseksponeringen over tid. Endringen markerer en viktig anerkjennelse av de helsemessige risikoene disse yrkesgruppene utsettes for gjennom sitt arbeid med farlige stoffer og røyk. Samtidig har beslutningen utløst politisk debatt. SVs Kirsti Bergstø påpeker i en vurdering at det fortsatt er et merkbart mangfold av kreftformer som rammer kvinnelige arbeidstakere, som ennå ikke har fått den samme plasseringen på listene. Dette viser at det gjenstår politisk arbeid for å sikre et mer helhetlig regelverk som også fanger opp kvinne dominerte yrker med tilsvarende helserisiko. Organisasjoner og fagforeninger har lenge kjempet for en utvidelse av listen, og den kommende endringen blir sett på som et skritt i riktig retning for bedre rettssikkerhet og erstatningsvern for berørte arbeidstakere som blir syke av jobben sin.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/kreft-i-brann--og-feieryrkene-inn-pa-yrkessykdomsliste-1.18097935",
+            "title": "Kreft i brann- og feieryrkene inn på yrkessykdomsliste",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:10:37+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/norge/i/Br3d8l/sju-nye-krefttyper-oppfoeres-paa-yrkessykdomslista?utm_medium=rss",
+            "title": "Sju nye krefttyper oppføres på yrkessykdomslista",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:43:38+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19557256",
+            "title": "Sju nye krefttyper oppføres på yrkessykdomslista",
+            "is_secondary": false,
+            "published_at": "2026-12-21T16:32:50+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "1b991e0dedda08ff",
+        "continued_from": null,
+        "headline": "Kan demokratier konkurrere med Kinas KI-utvikling?",
+        "ingress": "En analyse av Kinas langsiktige og faste strategi for kunstig intelligens.",
+        "summary": "I en kommentar- og debattpreget sak løftes det fram et kritisk spørsmål om hvorvidt demokratiske samfunn har evnen til å konkurrere med Kinas hastighet innen utvikling av kunstig intelligens, ofte omtalt som Chinaspeed. Mens den offentlige debatten i vestlige land i stor grad har kretset rundt dagligdagse chatboter, produktivitetsverktøy og kortsiktige reguleringer, peker kilden på at Kinas overordnede nasjonale KI-plan har ligget fast over flere år. Dette gir landet en strategisk fordel gjennom langsiktig statlig styring, målrettede investeringer og en evne til å gjennomføre store teknologiske løft uten de samme politiske omveltningene som man ser i demokratier. Det vurderes at vestlige land risikerer å bli akterutseilt dersom man ikke klarer å samle seg om en mer helhetlig og offensiv industripolitikk på feltet. Analysen fremhever at tempoet i den globale teknologikappløpet krever en annen type handlekraft fra vestlige myndigheter og teknologiselskaper enn det som er tilfellet i dag, hvor fragmenterte initiativer og debatter om etikk ofte senker fremdriften i forhold til autoritete regimer som kan handle raskere og mer samlet.",
+        "content_type": "analyse_redaksjonell",
+        "content_group": "redaksjonelt",
+        "main_category": "geopolitikk",
+        "secondary_tags": [
+          "rom_cyber"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/teknologi/i/vkAjkV/kan-demokratier-konkurrere-med-ki-paa-chinaspeed?utm_medium=rss",
+            "title": "Kan demokratier konkurrere med KI på Chinaspeed?",
+            "is_secondary": false,
+            "published_at": "2026-12-21T05:39:44+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "747bafd061ba2d2e",
+        "continued_from": null,
+        "headline": "Byggeuhell rammet Nscale-prosjekt like før stans",
+        "ingress": "Konstruksjonsdeler raste sammen under det krisemerkede prosjektet i USA.",
+        "summary": "Ifølge opplysninger fra Financial Times har det funnet sted et byggeuhell på det omstridte Nscale-prosjektet i USA. Hendingen skjedde like før hele byggeprosjektet ble midlertidig stanset på grunn av akutt pengemangel, og rapportene viser at en del av konstruksjonen raste sammen. Prosjektet har vært preget av store finansielle utfordringer, og kollapsen av bygningsmassen føyer seg inn i rekken av problemer for den uheldige utbyggingen. Det er foreløpig ikke meldt om alvorlige personskader i forbindelse med raset, men hendelsen kaster et ufordelaktig lys over prosjektets styring og gjennomføringsevne i en allerede kritisk fase preget av økonomisk usikkerhet. Finansielle analytikere og involverte parter følger situasjonen tett for å vurdere de videre konsekvensene av både byggeuhellet og den totale stansen i arbeidet. Det gjenstår å se om prosjektet vil klare å hente inn ny finansiering som kan rette opp skadene og gjenoppta anleggsarbeidet, eller om hendelsen markerer slutten for den nåværende formen på utbyggingen i USA.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [
+          "rom_cyber"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/boers-og-finans/i/3B6z4L/ft-byggeuhell-paa-nscale-prosjektet-i-usa?utm_medium=rss",
+            "title": "FT: Byggeuhell på Nscale-prosjektet i USA",
+            "is_secondary": false,
+            "published_at": "2026-12-21T06:23:26+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "50d1e247278fb350",
+        "continued_from": null,
+        "headline": "Svensk Bank-ID ute av drift etter dataangrep",
+        "ingress": "Sveriges versjon av Bank-ID rammet av et dataangrep midt i førjulshandelen.",
+        "summary": "Den svenske befolkningens digitale ID-løsning, Bank-ID, har blitt rammet av et omfattende driftsstans midt under den intense førjulshandelen. Årsaken til utfallene er bekreftet å være et dataangrep rettet mot systemet. Dette har skapt store problemer for både forbrukere som forsøker å gjennomføre betalinger og nettlesing, samt for bedrifter som er avhengige av den digitale verifiseringen for å gjennomføre transaksjoner i en av årets viktigste salgsperioder. Tekniske team arbeider på spreng med å avverge angrepet, sikre infrastrukturen og få tjenestene opp igjen så raskt som overhode mulig. Hendelsen viser sårbarheten i kritiske digitale fellesfunksjoner når de utsettes for målrettede digitale trusler. Myndigheter og leverandører samarbeider for å begrense skadeomfanget og gjenopprette normal drift, men situasjonen har ført til betydelig frustrasjon blant brukere som opplever at digitale tjenester svikter når de trengs som mest. Sikkerhetseksperter peker på at slike angrep mot digitale ID-er understreker behovet for robuste sikringstiltak og beredskap mot fremtidige digitale trusler i finanssektoren.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "nordisk_politikk",
+        "secondary_tags": [
+          "rom_cyber"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/qORXdL/svensk-bank-id-nede-utsatt-for-dataangrep?utm_medium=rss",
+            "title": "Svensk Bank-ID nede – utsatt for dataangrep",
+            "is_secondary": false,
+            "published_at": "2026-12-21T13:39:21+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "d0af992d010efd23",
+        "continued_from": null,
+        "headline": "Global datalekkasje rammer Ikea og norske kunder",
+        "ingress": "Datainnbrudd hos underleverandør berører Ikea-kunder over hele verden.",
+        "summary": "Møbelgiganten Ikea har blitt rammet av en global datalekkasje etter at programvareselskapet Yotpo, som leverer tjenester til selskapet, har vært utsatt for et datainnbrudd. Hendelsen berører kunder over hele verden, og norske kunder er blant dem som har fått sine opplysninger kompromittert. Administrerende direktør Tomer Tagrin i Yotpo opplyser at datainnbruddet, avhengig av den aktuelle nettbutikken, kan omfatte kundenes fulle navn, e-postadresser, telefonnumre samt detaljer om bestillinger og kjøpte produkter. TV2 melder at verken Ikea eller leverandøren foreløpig har full oversikt over nøyaktig hvor mange enkeltpersoner som faktisk er rammet av lekkasjen. Selskapene jobber nå med å kartlegge omfanget av datainnbruddet og varsle de berørte partene i tråd med gjeldende personvernregler. Hendelsen understreker den sårbarheten som ligger i at store detaljhandelsforetak er avhengige av eksterne tjenesteleverandører for sin digitale infrastruktur. Eksperter minner om at berørte kunder bør være ekstra oppmerksomme på potensielle svindelforsøk i form av phishing-epost eller mistenkelige henvendelser som utnytter opplysningene som har kommet på avveie i kjølvannet av denne globale hendelsen.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "rom_cyber",
+        "secondary_tags": [],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/ikea-rammet-av-datalekkasje-1.18097865",
+            "title": "Ikea rammet av datalekkasje",
+            "is_secondary": false,
+            "published_at": "2026-12-21T06:18:34+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19555116",
+            "title": "Ikea utsatt for global datalekkasje – norske kunder rammet",
+            "is_secondary": false,
+            "published_at": "2026-12-21T05:46:36+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "cd79c411e6b22fa9",
+        "continued_from": null,
+        "headline": "Ektemann dømt til livstid for overgrep",
+        "ingress": "En britisk mann er dømt til livstid i fengsel for å ha dopet ned og voldtatt sin ektefelle Joanne Young over en periode på tretten år, samt solgt henne til andre menn.",
+        "summary": "En britisk mann er i en domstol dømt til fengsel på livstid etter å ha blitt funnet skyldig i å ha dopet ned og forgrepet seg på sin ektefelle, Joanne Young, over en tidsperiode på tretten år. Rettssaken og dommen har vakt oppsikt, da det kom fram under sakens behandling at ektemannen i tillegg til egne overgrep solgte henne til andre menn som også voldtok henne. Saken har blitt bredt omtalt i medier som NRK, VG og Aftenposten, der det bekreftes at dommen nå har falt. Det foreligger ikke opplysninger om en eventuell anke i de foreliggende kildene, og sakens alvorlige karakter har blitt fremhevet i samtlige omtaler. Dommen slår fast alvoret i handlingene som har pågått uforstyrret i over et decennium, og setter et foreløpig punktum for en av de mest grove overgrepssakene som har rystet offentlighetens søkelys i Storbritannia den senere tiden. Ektemannens handlinger blir av mediene beskrevet som systematisk utnyttelse av ektefellen over år.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/joanne-youngs-ektemann-domt-til-livstid-i-fengsel-1.18097952",
+            "title": "Joanne Youngs ektemann dømt til livstid i fengsel",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:52:57+00:00"
+          },
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/7P5Q2K/straffeutmaaling-i-overgrepssaken-mot-joanne-young?utm_medium=rss",
+            "title": "Dopet ned og voldtatt i 13 år: Eksmann dømt til livstidsstraff",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:53:23+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/Ebw5G3/livsvarig-fengsel-for-britisk-mann-som-forgrep-seg-paa-ektefellen-i-en-aarrekke?utm_medium=rss",
+            "title": "Livsvarig fengsel for britisk mann som forgrep seg på ektefellen i en årrekke",
+            "is_secondary": false,
+            "published_at": "2026-12-21T14:53:01+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "0aeebc7ee379272d",
+        "continued_from": null,
+        "headline": "Braathen kjemper for fjerde strake seier",
+        "ingress": "Lucas Pinheiro Braathen jakter sin fjerde strake seier i slalåm i Alta, med to andre nordmenn på skuddhold.",
+        "summary": "Lucas Pinheiro Braathen er i en posisjon hvor han kan sikre seg sin fjerde strake seier i slalåmrennet som arrangeres i Alta. Ifølge VG er den 26 år gamle utøveren i tetsjiktet, men han utfordres av konkurrenter. Blant annet befinner det seg to andre norske utøvere på skuddhold bak ham i feltet, noe som åpner for en spennende fortsettelse av rennet. Kildene gir foreløpig et knapt innblikk, men slår fast at Braathen har vist sterk form i slalåmbakken og har gode muligheter til å innkassere nok en triumf dersom han holder ledelsen og unngår feil i finaleomgangen. Konkurransen følges tett av sportsredaksjonene, og spenningen er knyttet til om de øvrige norske deltakerne klarer å tette luken opp til teten og kjempe om pallplasseringene når alt skal avgjøres i løpet av kort tid i Alta.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sport",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/sport/i/Lo1dl4/toeffe-forhold-i-alta-badia-to-nordmenn-paa-skuddhold?utm_medium=rss",
+            "title": "Braathen jakter sin fjerde strake seier – to nordmenn på skuddhold",
+            "is_secondary": false,
+            "published_at": "2026-12-21T17:17:37+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "dc329705fb00e678",
+        "continued_from": null,
+        "headline": "Kritikk mot Sverre Diesens sikkerhetspolitiske analysen",
+        "ingress": "Dagens Næringsliv vurderer Sverre Diesens utspill om USAs sikkerhetspolitikk som spekulative og trolig feilaktige.",
+        "summary": "Denne artikkelen utgjør en kommentar- eller debattvinklet vurdering fra Dagens Næringsliv, og presenterer ikke nøytral nyhetsrapportering. Innholdet retter kritikk mot Sverre Diesen og hans nylige uttalelser. Ifølge avisen fremstår Diesens påstander om USAs sikkerhetspolitikk overfor Europa som spekulative, og de blir betegnet som antagelig feilaktige. Kommentatoren drøfter de storpolitiske implikasjonene og argumenterer for at Diesens virkelighetsforståelse på dette området ikke holder mål når man gransker den faktiske amerikanske strategien overfor europeiske allierte. Det understrekes i analysen at slike analyser kan tegne et misvisende bilde av det transatlantiske sikkerhetssamarbeidet i en urolig tid. Det dreier seg her om en meningsytring og faglig uenighet rundt forsvarspolitikk snarere enn en tradisjonell nyhetshendelse, og leseren bes merke seg at vurderingen representerer avisens syn på saken slik det fremkommer gjennom spaltene deres.",
+        "content_type": "kommentar",
+        "content_group": "kommentar_debatt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/innlegg/sikkerhetspolitikk/elbridge-colby/sverre-diesen/diesen-over-alle-stovleskaft/2-1-2091026",
+            "title": "Diesen over alle støvleskaft",
+            "is_secondary": false,
+            "published_at": "2026-12-21T17:00:44+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": "Kommentarstoff – ikke selvstendig redaksjonell bekreftelse."
+      },
+      {
+        "story_id": "4e56be152cf68028",
+        "continued_from": null,
+        "headline": "Røabadet åpner igjen etter politisk strid",
+        "ingress": "Oslo kommune er enige med eierne, og det omstridte Røabadet åpner for publikum igjen mandag før jul.",
+        "summary": "Det omstridte Røabadet i Oslo gjør seg klart til å åpne dørene for publikum igjen mandag, etter en lengre periode preget av krangel og dyp uenighet mellom Oslo kommune og badets eiere. Partene har omsider kommet til en midlertidig avtale som gjør gjenåpningen mulig like før jul. Saken har hatt store politiske ringvirkninger i hovedstaden. Blant annet førte den opphetede situasjonen og bråket rundt håndteringen av Røabadet til at byutviklingsbyråd Anita Leirvik North, som representerer Høyre, valgte å gå av fra sin post. Gjenåpningen betyr at innbyggerne igjen kan benytte seg av fasilitetene, selv om den midlertidige avtalen vitner om at ikke alle langeffekter og permanente løsninger er endelig avklart mellom partene. Det gjenstår å se hvordan det videre samarbeidet vil utarte seg når den midlertidige avtalen skal revurderes, men for øyeblikket er altså konklusjon at badet slår opp portene som planlagt i tråd med den ferske enigheten mellom eierne og kommunen.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/kM31aB/roeabadet-aapner-til-jul?utm_medium=rss",
+            "title": "Røabadet åpner til jul",
+            "is_secondary": false,
+            "published_at": "2026-12-21T16:08:25+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/oslo/i/vkO3pj/roeabadet-aapner-igjen-for-publikum-etter-avtale-med-oslo-kommune?utm_medium=rss",
+            "title": "Det omstridte Røabadet åpner dørene for publikum igjen mandag",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:00:00+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "5b8c5ea44c2ad99f",
+        "continued_from": null,
+        "headline": "Vesten handlet billig, men Kina vant strategisk makt",
+        "ingress": "Aftenposten analyserer hvordan Vestens jakt på billige varer ga Kina en langt mer verdifull posisjon.",
+        "summary": "Teksten er en analyse fra Aftenposten som belyser den globale handelsutviklingen over flere tiår. Avisen argumenterer for at Vesten i lang tid prioriterte kortsiktige gevinster ved å hente billige varer fra Kina, og lot kineserne overta en stadig større del av produksjonen for alt det vestlige samfunnet trengte. Ifølge analysen var dette et strategisk feilgrep som ga Kina noe som var langt mer verdifullt enn ren profitt, nemlig industriell makt, teknologisk forsprang og økt geopolitisk innflytelse i verdenssamfunnet. Dette er en meningsbærende vurdering av økonomiske og politiske strukturer, og må leses som en kommentar til globaliseringens konsekvenser snarere enn en tradisjonell nyhetsrapport om en enkeltstående hendelse. Analysen peker på at de vestlige landene i etterpåklokskapens lys har blitt for avhengige av kinesisk produksjonskapasitet, noe som nå skaper hodebry for politikere og næringslivsledere som forsøker å bygge opp igjen egen beredskap og sikre forsyningslinjene i en stadig mer spent geopolitisk situasjon.",
+        "content_type": "analyse_redaksjonell",
+        "content_group": "redaksjonelt",
+        "main_category": "geopolitikk",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/Ebwoql/vi-ville-ha-billige-varer-kina-fikk-noe-langt-mer-verdifullt?utm_medium=rss",
+            "title": "Vi ville ha billige varer. Kina fikk noe langt mer verdifullt.",
+            "is_secondary": false,
+            "published_at": "2026-12-21T17:50:45+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "d2a6f725a12a7288",
+        "continued_from": null,
+        "headline": "Petter Stordalen vant skattestrid i Høyesterett",
+        "ingress": "Petter Stordalen og Strawberry har vunnet over Skatteetaten i Høyesterett i en sak som startet i 2015.",
+        "summary": "Hotellkongen Petter Stordalen og hans selskap Strawberry har nåseiret over Skatteetaten i en langvarig skattestrid som har versert i det norske rettssystemet siden 2015. Høyesterett har kommet fram til en avgjørelse som gir Stordalen fullt medhold i saken som i hovedsak har handlet om skattefradrag for hotellselskapene. I dommen slås det fast at selskapene har vunnet saken fullstendig. I tillegg til å tape selve substansen i tvisten, er Skatteetaten av Høyesterett blitt dømt til å dekke Strawberrys saksomkostninger, som beløper seg til 460 000 kroner. Saken har vakt stor oppmerksomhet i næringslivet og er blitt dekket av en rekke medier, herunder NRK, E24, Dagens Næringsliv, Aftenposten og TV 2. Dommens konklusjon setter et endelig punktum for den årelange konflikten mellom hotellimperiet og norske skattemyndigheter, og gir avklaring på det prinsipielle spørsmålet om skattefradragene som har vært kjernen i uenigheten. Stordalens advokater og medarbeidere har uttrykt tilfredshet med at Høyesterett har gitt dem medhold på alle vesentlige punkter etter en grundig og svært langvarig juridkelig prosess gjennom flere rettsinstanser.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [
+          "norsk_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/e24_-petter-stordalen-vant-over-skatteetaten-i-hoyesterett-1.18097959",
+            "title": "E24: Petter Stordalen vant over Skatteetaten i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:09:00+00:00"
+          },
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/jus/petter-stordalen/petter-stordalen-vant-over-skatteetaten-i-hoyesterett/2-1-2092246",
+            "title": "Petter Stordalen vant over Skatteetaten i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:11:38+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/naeringsliv/i/kM3Xoa/stordalen-seier-i-hoeyesterett?utm_medium=rss",
+            "title": "Stordalen-seier i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:02:34+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://e24.no/i/kM3Xoa?utm_medium=rss",
+            "title": "Stordalen-seier i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:02:36+00:00"
+          },
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19557128",
+            "title": "Vant mot Skatteetaten i Høyesterett",
+            "is_secondary": false,
+            "published_at": "2026-12-21T15:29:50+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 5,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      }
+    ],
+    "generated_at": "2026-12-21T19:02:20.211115+01:00",
+    "edition_date": "2026-12-21",
+    "edition_type": "evening",
+    "source_health": {
+      "status": "degraded",
+      "coverage": {
+        "configured_source_count": 28,
+        "desired_source_count": 40,
+        "checked_source_count": 28,
+        "usable_source_count": 25,
+        "missing_source_count": 15,
+        "failed_source_count": 1,
+        "known_unavailable_source_count": 12,
+        "usable_article_count": 212,
+        "undated_article_count": 6,
+        "future_article_count": 0,
+        "stale_article_count": 9
+      },
+      "sources": [
+        {
+          "source_id": "nrk",
+          "name": "NRK",
+          "url": "https://www.nrk.no/nyheter/siste.rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:15.135993+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T16:06:55+00:00",
+          "earliest_usable_published_at": "2026-12-21T03:12:15+00:00",
+          "latest_usable_published_at": "2026-12-21T16:06:55+00:00",
+          "error": null
+        },
+        {
+          "source_id": "dn",
+          "name": "DN",
+          "url": "https://services.dn.no/api/feed/rss/",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:15.374765+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:12:44+00:00",
+          "earliest_usable_published_at": "2026-12-21T08:59:11+00:00",
+          "latest_usable_published_at": "2026-12-21T17:12:44+00:00",
+          "error": null
+        },
+        {
+          "source_id": "e24",
+          "name": "E24",
+          "url": "https://e24.no/rss2",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:16.345510+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T16:52:07+00:00",
+          "earliest_usable_published_at": "2026-12-20T18:15:57+00:00",
+          "latest_usable_published_at": "2026-12-21T16:52:07+00:00",
+          "error": null
+        },
+        {
+          "source_id": "vg",
+          "name": "VG",
+          "url": "https://www.vg.no/rss/feed/",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:16.782717+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:38:59+00:00",
+          "earliest_usable_published_at": "2026-12-21T11:35:29+00:00",
+          "latest_usable_published_at": "2026-12-21T17:38:59+00:00",
+          "error": null
+        },
+        {
+          "source_id": "aftenposten",
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:17.409777+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:50:45+00:00",
+          "earliest_usable_published_at": "2026-12-21T11:20:42+00:00",
+          "latest_usable_published_at": "2026-12-21T17:50:45+00:00",
+          "error": null
+        },
+        {
+          "source_id": "tv2",
+          "name": "TV2",
+          "url": "https://www.tv2.no/rss/nyheter/",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:18.019894+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T16:32:50+00:00",
+          "earliest_usable_published_at": "2026-12-21T05:05:38+00:00",
+          "latest_usable_published_at": "2026-12-21T16:32:50+00:00",
+          "error": null
+        },
+        {
+          "source_id": "nettavisen",
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/service/rich-rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:19.263693+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:50:59+00:00",
+          "earliest_usable_published_at": "2026-12-21T15:54:34+00:00",
+          "latest_usable_published_at": "2026-12-21T17:50:59+00:00",
+          "error": null
+        },
+        {
+          "source_id": "di",
+          "name": "Dagens Industri",
+          "url": "https://www.di.se/rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:20.230476+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:40:24+00:00",
+          "earliest_usable_published_at": "2026-12-21T16:38:29+00:00",
+          "latest_usable_published_at": "2026-12-21T17:40:24+00:00",
+          "error": null
+        },
+        {
+          "source_id": "svd",
+          "name": "Svenska Dagbladet",
+          "url": "https://www.svd.se/feed/articles.rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:20.926983+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T16:10:17+00:00",
+          "earliest_usable_published_at": "2026-12-21T14:04:27+00:00",
+          "latest_usable_published_at": "2026-12-21T16:10:17+00:00",
+          "error": null
+        },
+        {
+          "source_id": "borsen",
+          "name": "Børsen",
+          "url": "https://borsen.dk/rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:21.511148+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:48:49+00:00",
+          "earliest_usable_published_at": "2026-12-21T16:44:44+00:00",
+          "latest_usable_published_at": "2026-12-21T17:48:49+00:00",
+          "error": null
+        },
+        {
+          "source_id": "politiken",
+          "name": "Politiken",
+          "url": "https://politiken.dk/rss/senestenyt.rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:22.504901+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:57:10+00:00",
+          "earliest_usable_published_at": "2026-12-21T15:52:47+00:00",
+          "latest_usable_published_at": "2026-12-21T17:57:10+00:00",
+          "error": null
+        },
+        {
+          "source_id": "kauppalehti",
+          "name": "Kauppalehti",
+          "url": "https://feeds.kauppalehti.fi/rss/main",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:22.678636+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:30:00+00:00",
+          "earliest_usable_published_at": "2026-12-21T15:30:00+00:00",
+          "latest_usable_published_at": "2026-12-21T17:30:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "hs",
+          "name": "Helsingin Sanomat",
+          "url": "https://www.hs.fi/rss/tuoreimmat.xml",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:23.290458+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:43:00+00:00",
+          "earliest_usable_published_at": "2026-12-21T16:12:00+00:00",
+          "latest_usable_published_at": "2026-12-21T17:43:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "handelsblatt",
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:23.448501+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:29:59+00:00",
+          "earliest_usable_published_at": "2026-12-21T17:00:00+00:00",
+          "latest_usable_published_at": "2026-12-21T17:29:59+00:00",
+          "error": null
+        },
+        {
+          "source_id": "faz",
+          "name": "FAZ",
+          "url": "https://www.faz.net/rss/aktuell/",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:23.562457+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:00:00+00:00",
+          "earliest_usable_published_at": "2026-12-21T05:31:14+00:00",
+          "latest_usable_published_at": "2026-12-21T17:00:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "ft",
+          "name": "Financial Times",
+          "url": "https://www.ft.com/rss/home",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:24.513452+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T12:13:20+00:00",
+          "earliest_usable_published_at": "2026-12-21T05:00:03+00:00",
+          "latest_usable_published_at": "2026-12-21T12:13:20+00:00",
+          "error": null
+        },
+        {
+          "source_id": "bbc",
+          "name": "BBC",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:25.312543+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T15:54:41+00:00",
+          "earliest_usable_published_at": "2026-12-21T00:12:22+00:00",
+          "latest_usable_published_at": "2026-12-21T15:54:41+00:00",
+          "error": null
+        },
+        {
+          "source_id": "lemonde",
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/rss/une.xml",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:25.383086+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:07:23+00:00",
+          "earliest_usable_published_at": "2026-12-21T03:30:04+00:00",
+          "latest_usable_published_at": "2026-12-21T17:07:23+00:00",
+          "error": null
+        },
+        {
+          "source_id": "wsj",
+          "name": "Wall Street Journal",
+          "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2026-12-21T18:00:25.475683+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 6,
+          "latest_published_at": "2025-01-27T19:26:00+00:00",
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "nyt",
+          "name": "New York Times",
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:25.583995+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:47:53+00:00",
+          "earliest_usable_published_at": "2026-12-21T05:01:06+00:00",
+          "latest_usable_published_at": "2026-12-21T17:47:53+00:00",
+          "error": null
+        },
+        {
+          "source_id": "nikkei",
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/rss/feed/nar",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2026-12-21T18:00:25.638377+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 0,
+          "undated_article_count": 6,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "scmp",
+          "name": "SCMP",
+          "url": "https://www.scmp.com/rss/91/feed",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:25.689850+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:38:11+00:00",
+          "earliest_usable_published_at": "2026-12-21T14:35:27+00:00",
+          "latest_usable_published_at": "2026-12-21T17:38:11+00:00",
+          "error": null
+        },
+        {
+          "source_id": "aljazeera",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:26.328153+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:32:06+00:00",
+          "earliest_usable_published_at": "2026-12-21T16:08:26+00:00",
+          "latest_usable_published_at": "2026-12-21T17:32:06+00:00",
+          "error": null
+        },
+        {
+          "source_id": "bloomberg",
+          "name": "Bloomberg",
+          "url": "https://feeds.bloomberg.com/markets/news.rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:26.483260+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:38:50+00:00",
+          "earliest_usable_published_at": "2026-12-20T22:04:44+00:00",
+          "latest_usable_published_at": "2026-12-21T17:38:50+00:00",
+          "error": null
+        },
+        {
+          "source_id": "france24",
+          "name": "France 24",
+          "url": "https://www.france24.com/en/rss",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:26.918689+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T17:50:09+00:00",
+          "earliest_usable_published_at": "2026-12-21T15:11:15+00:00",
+          "latest_usable_published_at": "2026-12-21T17:50:09+00:00",
+          "error": null
+        },
+        {
+          "source_id": "eu",
+          "name": "EU-kommisjonen",
+          "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:27.096947+00:00",
+          "candidate_count": 4,
+          "usable_article_count": 4,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2026-12-21T10:24:02+00:00",
+          "earliest_usable_published_at": "2026-12-20T23:00:00+00:00",
+          "latest_usable_published_at": "2026-12-21T10:24:02+00:00",
+          "error": null
+        },
+        {
+          "source_id": "eia",
+          "name": "EIA",
+          "url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "status": "current",
+          "attempted_at": "2026-12-21T18:00:27.831529+00:00",
+          "candidate_count": 4,
+          "usable_article_count": 1,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 3,
+          "latest_published_at": "2026-12-21T14:00:00+00:00",
+          "earliest_usable_published_at": "2026-12-21T14:00:00+00:00",
+          "latest_usable_published_at": "2026-12-21T14:00:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "esa",
+          "name": "ESA",
+          "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+          "status": "fetch_failed",
+          "attempted_at": "2026-12-21T18:00:27.997379+00:00",
+          "candidate_count": 0,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "known_unavailable_sources": [
+        {
+          "id": "dagbladet",
+          "name": "Dagbladet",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "klassekampen",
+          "name": "Klassekampen",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "abcnyheter",
+          "name": "ABC Nyheter",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters",
+          "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+        },
+        {
+          "id": "ap",
+          "name": "Associated Press",
+          "reason": "Har stengt offentlig RSS (401)"
+        },
+        {
+          "id": "jyllandsposten",
+          "name": "Jyllands-Posten",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "lesechos",
+          "name": "Les Echos",
+          "reason": "Blokkerer automatisert henting (403)"
+        },
+        {
+          "id": "times",
+          "name": "The Times",
+          "reason": "Ikke tilgjengelig uten abonnement"
+        },
+        {
+          "id": "osce",
+          "name": "OSCE",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "iea",
+          "name": "IEA",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "opec",
+          "name": "OPEC",
+          "reason": "Blokkerer automatisert henting"
+        },
+        {
+          "id": "un",
+          "name": "FN",
+          "reason": "Feed ustabil ved verifisering"
+        }
+      ]
+    },
+    "status": {
+      "attempted_at": "2026-12-21T19:00:15.135962+01:00",
+      "source_attempts": [
+        {
+          "source_id": "nrk",
+          "attempted_at": "2026-12-21T18:00:15.135993+00:00"
+        },
+        {
+          "source_id": "dn",
+          "attempted_at": "2026-12-21T18:00:15.374765+00:00"
+        },
+        {
+          "source_id": "e24",
+          "attempted_at": "2026-12-21T18:00:16.345510+00:00"
+        },
+        {
+          "source_id": "vg",
+          "attempted_at": "2026-12-21T18:00:16.782717+00:00"
+        },
+        {
+          "source_id": "aftenposten",
+          "attempted_at": "2026-12-21T18:00:17.409777+00:00"
+        },
+        {
+          "source_id": "tv2",
+          "attempted_at": "2026-12-21T18:00:18.019894+00:00"
+        },
+        {
+          "source_id": "nettavisen",
+          "attempted_at": "2026-12-21T18:00:19.263693+00:00"
+        },
+        {
+          "source_id": "di",
+          "attempted_at": "2026-12-21T18:00:20.230476+00:00"
+        },
+        {
+          "source_id": "svd",
+          "attempted_at": "2026-12-21T18:00:20.926983+00:00"
+        },
+        {
+          "source_id": "borsen",
+          "attempted_at": "2026-12-21T18:00:21.511148+00:00"
+        },
+        {
+          "source_id": "politiken",
+          "attempted_at": "2026-12-21T18:00:22.504901+00:00"
+        },
+        {
+          "source_id": "kauppalehti",
+          "attempted_at": "2026-12-21T18:00:22.678636+00:00"
+        },
+        {
+          "source_id": "hs",
+          "attempted_at": "2026-12-21T18:00:23.290458+00:00"
+        },
+        {
+          "source_id": "handelsblatt",
+          "attempted_at": "2026-12-21T18:00:23.448501+00:00"
+        },
+        {
+          "source_id": "faz",
+          "attempted_at": "2026-12-21T18:00:23.562457+00:00"
+        },
+        {
+          "source_id": "ft",
+          "attempted_at": "2026-12-21T18:00:24.513452+00:00"
+        },
+        {
+          "source_id": "bbc",
+          "attempted_at": "2026-12-21T18:00:25.312543+00:00"
+        },
+        {
+          "source_id": "lemonde",
+          "attempted_at": "2026-12-21T18:00:25.383086+00:00"
+        },
+        {
+          "source_id": "wsj",
+          "attempted_at": "2026-12-21T18:00:25.475683+00:00"
+        },
+        {
+          "source_id": "nyt",
+          "attempted_at": "2026-12-21T18:00:25.583995+00:00"
+        },
+        {
+          "source_id": "nikkei",
+          "attempted_at": "2026-12-21T18:00:25.638377+00:00"
+        },
+        {
+          "source_id": "scmp",
+          "attempted_at": "2026-12-21T18:00:25.689850+00:00"
+        },
+        {
+          "source_id": "aljazeera",
+          "attempted_at": "2026-12-21T18:00:26.328153+00:00"
+        },
+        {
+          "source_id": "bloomberg",
+          "attempted_at": "2026-12-21T18:00:26.483260+00:00"
+        },
+        {
+          "source_id": "france24",
+          "attempted_at": "2026-12-21T18:00:26.918689+00:00"
+        },
+        {
+          "source_id": "eu",
+          "attempted_at": "2026-12-21T18:00:27.096947+00:00"
+        },
+        {
+          "source_id": "eia",
+          "attempted_at": "2026-12-21T18:00:27.831529+00:00"
+        },
+        {
+          "source_id": "esa",
+          "attempted_at": "2026-12-21T18:00:27.997379+00:00"
+        }
+      ],
+      "source_errors": [
+        {
+          "source": "ESA",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "unavailable_sources": [
+        {
+          "id": "dagbladet",
+          "name": "Dagbladet",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "klassekampen",
+          "name": "Klassekampen",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "abcnyheter",
+          "name": "ABC Nyheter",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters",
+          "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+        },
+        {
+          "id": "ap",
+          "name": "Associated Press",
+          "reason": "Har stengt offentlig RSS (401)"
+        },
+        {
+          "id": "jyllandsposten",
+          "name": "Jyllands-Posten",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "lesechos",
+          "name": "Les Echos",
+          "reason": "Blokkerer automatisert henting (403)"
+        },
+        {
+          "id": "times",
+          "name": "The Times",
+          "reason": "Ikke tilgjengelig uten abonnement"
+        },
+        {
+          "id": "osce",
+          "name": "OSCE",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "iea",
+          "name": "IEA",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "opec",
+          "name": "OPEC",
+          "reason": "Blokkerer automatisert henting"
+        },
+        {
+          "id": "un",
+          "name": "FN",
+          "reason": "Feed ustabil ved verifisering"
+        }
+      ],
+      "source_health": {
+        "status": "degraded",
+        "coverage": {
+          "configured_source_count": 28,
+          "desired_source_count": 40,
+          "checked_source_count": 28,
+          "usable_source_count": 25,
+          "missing_source_count": 15,
+          "failed_source_count": 1,
+          "known_unavailable_source_count": 12,
+          "usable_article_count": 212,
+          "undated_article_count": 6,
+          "future_article_count": 0,
+          "stale_article_count": 9
+        },
+        "sources": [
+          {
+            "source_id": "nrk",
+            "name": "NRK",
+            "url": "https://www.nrk.no/nyheter/siste.rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:15.135993+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T16:06:55+00:00",
+            "earliest_usable_published_at": "2026-12-21T03:12:15+00:00",
+            "latest_usable_published_at": "2026-12-21T16:06:55+00:00",
+            "error": null
+          },
+          {
+            "source_id": "dn",
+            "name": "DN",
+            "url": "https://services.dn.no/api/feed/rss/",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:15.374765+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:12:44+00:00",
+            "earliest_usable_published_at": "2026-12-21T08:59:11+00:00",
+            "latest_usable_published_at": "2026-12-21T17:12:44+00:00",
+            "error": null
+          },
+          {
+            "source_id": "e24",
+            "name": "E24",
+            "url": "https://e24.no/rss2",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:16.345510+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T16:52:07+00:00",
+            "earliest_usable_published_at": "2026-12-20T18:15:57+00:00",
+            "latest_usable_published_at": "2026-12-21T16:52:07+00:00",
+            "error": null
+          },
+          {
+            "source_id": "vg",
+            "name": "VG",
+            "url": "https://www.vg.no/rss/feed/",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:16.782717+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:38:59+00:00",
+            "earliest_usable_published_at": "2026-12-21T11:35:29+00:00",
+            "latest_usable_published_at": "2026-12-21T17:38:59+00:00",
+            "error": null
+          },
+          {
+            "source_id": "aftenposten",
+            "name": "Aftenposten",
+            "url": "https://www.aftenposten.no/rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:17.409777+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:50:45+00:00",
+            "earliest_usable_published_at": "2026-12-21T11:20:42+00:00",
+            "latest_usable_published_at": "2026-12-21T17:50:45+00:00",
+            "error": null
+          },
+          {
+            "source_id": "tv2",
+            "name": "TV2",
+            "url": "https://www.tv2.no/rss/nyheter/",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:18.019894+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T16:32:50+00:00",
+            "earliest_usable_published_at": "2026-12-21T05:05:38+00:00",
+            "latest_usable_published_at": "2026-12-21T16:32:50+00:00",
+            "error": null
+          },
+          {
+            "source_id": "nettavisen",
+            "name": "Nettavisen",
+            "url": "https://www.nettavisen.no/service/rich-rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:19.263693+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:50:59+00:00",
+            "earliest_usable_published_at": "2026-12-21T15:54:34+00:00",
+            "latest_usable_published_at": "2026-12-21T17:50:59+00:00",
+            "error": null
+          },
+          {
+            "source_id": "di",
+            "name": "Dagens Industri",
+            "url": "https://www.di.se/rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:20.230476+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:40:24+00:00",
+            "earliest_usable_published_at": "2026-12-21T16:38:29+00:00",
+            "latest_usable_published_at": "2026-12-21T17:40:24+00:00",
+            "error": null
+          },
+          {
+            "source_id": "svd",
+            "name": "Svenska Dagbladet",
+            "url": "https://www.svd.se/feed/articles.rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:20.926983+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T16:10:17+00:00",
+            "earliest_usable_published_at": "2026-12-21T14:04:27+00:00",
+            "latest_usable_published_at": "2026-12-21T16:10:17+00:00",
+            "error": null
+          },
+          {
+            "source_id": "borsen",
+            "name": "Børsen",
+            "url": "https://borsen.dk/rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:21.511148+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:48:49+00:00",
+            "earliest_usable_published_at": "2026-12-21T16:44:44+00:00",
+            "latest_usable_published_at": "2026-12-21T17:48:49+00:00",
+            "error": null
+          },
+          {
+            "source_id": "politiken",
+            "name": "Politiken",
+            "url": "https://politiken.dk/rss/senestenyt.rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:22.504901+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:57:10+00:00",
+            "earliest_usable_published_at": "2026-12-21T15:52:47+00:00",
+            "latest_usable_published_at": "2026-12-21T17:57:10+00:00",
+            "error": null
+          },
+          {
+            "source_id": "kauppalehti",
+            "name": "Kauppalehti",
+            "url": "https://feeds.kauppalehti.fi/rss/main",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:22.678636+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:30:00+00:00",
+            "earliest_usable_published_at": "2026-12-21T15:30:00+00:00",
+            "latest_usable_published_at": "2026-12-21T17:30:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "hs",
+            "name": "Helsingin Sanomat",
+            "url": "https://www.hs.fi/rss/tuoreimmat.xml",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:23.290458+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:43:00+00:00",
+            "earliest_usable_published_at": "2026-12-21T16:12:00+00:00",
+            "latest_usable_published_at": "2026-12-21T17:43:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "handelsblatt",
+            "name": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:23.448501+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:29:59+00:00",
+            "earliest_usable_published_at": "2026-12-21T17:00:00+00:00",
+            "latest_usable_published_at": "2026-12-21T17:29:59+00:00",
+            "error": null
+          },
+          {
+            "source_id": "faz",
+            "name": "FAZ",
+            "url": "https://www.faz.net/rss/aktuell/",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:23.562457+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:00:00+00:00",
+            "earliest_usable_published_at": "2026-12-21T05:31:14+00:00",
+            "latest_usable_published_at": "2026-12-21T17:00:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "ft",
+            "name": "Financial Times",
+            "url": "https://www.ft.com/rss/home",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:24.513452+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T12:13:20+00:00",
+            "earliest_usable_published_at": "2026-12-21T05:00:03+00:00",
+            "latest_usable_published_at": "2026-12-21T12:13:20+00:00",
+            "error": null
+          },
+          {
+            "source_id": "bbc",
+            "name": "BBC",
+            "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:25.312543+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T15:54:41+00:00",
+            "earliest_usable_published_at": "2026-12-21T00:12:22+00:00",
+            "latest_usable_published_at": "2026-12-21T15:54:41+00:00",
+            "error": null
+          },
+          {
+            "source_id": "lemonde",
+            "name": "Le Monde",
+            "url": "https://www.lemonde.fr/rss/une.xml",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:25.383086+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:07:23+00:00",
+            "earliest_usable_published_at": "2026-12-21T03:30:04+00:00",
+            "latest_usable_published_at": "2026-12-21T17:07:23+00:00",
+            "error": null
+          },
+          {
+            "source_id": "wsj",
+            "name": "Wall Street Journal",
+            "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2026-12-21T18:00:25.475683+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 6,
+            "latest_published_at": "2025-01-27T19:26:00+00:00",
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "nyt",
+            "name": "New York Times",
+            "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:25.583995+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:47:53+00:00",
+            "earliest_usable_published_at": "2026-12-21T05:01:06+00:00",
+            "latest_usable_published_at": "2026-12-21T17:47:53+00:00",
+            "error": null
+          },
+          {
+            "source_id": "nikkei",
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/rss/feed/nar",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2026-12-21T18:00:25.638377+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 0,
+            "undated_article_count": 6,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "scmp",
+            "name": "SCMP",
+            "url": "https://www.scmp.com/rss/91/feed",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:25.689850+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:38:11+00:00",
+            "earliest_usable_published_at": "2026-12-21T14:35:27+00:00",
+            "latest_usable_published_at": "2026-12-21T17:38:11+00:00",
+            "error": null
+          },
+          {
+            "source_id": "aljazeera",
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/xml/rss/all.xml",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:26.328153+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:32:06+00:00",
+            "earliest_usable_published_at": "2026-12-21T16:08:26+00:00",
+            "latest_usable_published_at": "2026-12-21T17:32:06+00:00",
+            "error": null
+          },
+          {
+            "source_id": "bloomberg",
+            "name": "Bloomberg",
+            "url": "https://feeds.bloomberg.com/markets/news.rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:26.483260+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:38:50+00:00",
+            "earliest_usable_published_at": "2026-12-20T22:04:44+00:00",
+            "latest_usable_published_at": "2026-12-21T17:38:50+00:00",
+            "error": null
+          },
+          {
+            "source_id": "france24",
+            "name": "France 24",
+            "url": "https://www.france24.com/en/rss",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:26.918689+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T17:50:09+00:00",
+            "earliest_usable_published_at": "2026-12-21T15:11:15+00:00",
+            "latest_usable_published_at": "2026-12-21T17:50:09+00:00",
+            "error": null
+          },
+          {
+            "source_id": "eu",
+            "name": "EU-kommisjonen",
+            "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:27.096947+00:00",
+            "candidate_count": 4,
+            "usable_article_count": 4,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2026-12-21T10:24:02+00:00",
+            "earliest_usable_published_at": "2026-12-20T23:00:00+00:00",
+            "latest_usable_published_at": "2026-12-21T10:24:02+00:00",
+            "error": null
+          },
+          {
+            "source_id": "eia",
+            "name": "EIA",
+            "url": "https://www.eia.gov/rss/todayinenergy.xml",
+            "status": "current",
+            "attempted_at": "2026-12-21T18:00:27.831529+00:00",
+            "candidate_count": 4,
+            "usable_article_count": 1,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 3,
+            "latest_published_at": "2026-12-21T14:00:00+00:00",
+            "earliest_usable_published_at": "2026-12-21T14:00:00+00:00",
+            "latest_usable_published_at": "2026-12-21T14:00:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "esa",
+            "name": "ESA",
+            "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+            "status": "fetch_failed",
+            "attempted_at": "2026-12-21T18:00:27.997379+00:00",
+            "candidate_count": 0,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "known_unavailable_sources": [
+          {
+            "id": "dagbladet",
+            "name": "Dagbladet",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "klassekampen",
+            "name": "Klassekampen",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "abcnyheter",
+            "name": "ABC Nyheter",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "reuters",
+            "name": "Reuters",
+            "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+          },
+          {
+            "id": "ap",
+            "name": "Associated Press",
+            "reason": "Har stengt offentlig RSS (401)"
+          },
+          {
+            "id": "jyllandsposten",
+            "name": "Jyllands-Posten",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "lesechos",
+            "name": "Les Echos",
+            "reason": "Blokkerer automatisert henting (403)"
+          },
+          {
+            "id": "times",
+            "name": "The Times",
+            "reason": "Ikke tilgjengelig uten abonnement"
+          },
+          {
+            "id": "osce",
+            "name": "OSCE",
+            "reason": "Ingen fungerende RSS-feed"
+          },
+          {
+            "id": "iea",
+            "name": "IEA",
+            "reason": "Ingen fungerende RSS-feed"
+          },
+          {
+            "id": "opec",
+            "name": "OPEC",
+            "reason": "Blokkerer automatisert henting"
+          },
+          {
+            "id": "un",
+            "name": "FN",
+            "reason": "Feed ustabil ved verifisering"
+          }
+        ]
+      },
+      "dropped_count": 46,
+      "drop_reasons": []
+    }
+  }
+}
