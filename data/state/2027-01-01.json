@@ -1,0 +1,2025 @@
+{
+  "date": "2027-01-01",
+  "evening": {
+    "stories": [
+      {
+        "story_id": "79883717b768e6f2",
+        "continued_from": null,
+        "headline": "Minst 13 drept i nye israelske angrep mot Gaza",
+        "ingress": "Flere mennesker, deriblant barn, er drept i israelske luftangrep og skyting på Gazastripen første nyttårsdag.",
+        "summary": "Lokale redningsmyndigheter og internasjonale medier melder at mellom 13 og 14 palestinere er drept i israelske angrep på den okkuperte Gazastripen første nyttårsdag. Blant de drepte er det meldt om barn og en familie på sju. Det israelske militæret har bekreftet at de har utført luftangrep mot blant annet Deir al-Balah og Gaza by, og hevder at operasjonene var rettet mot terrorister og militante. Angrepene skjer til tross for at partene inngikk en våpenhvile i oktober 2025, og situasjonen fortsetter å kreve menneskeliv etter at Gadi Eisenkot tok over som statsminister etter Benjamin Netanyahu. Ifølge tilgjengelige tall har dødstallene steget betydelig siden konflikten skjerpet seg. Kilder opplyser at angrepene har funnet sted på tvers av enklaven, noe som skaper stor usikkerhet rundt befolkningens sikkerhet og den skjøre våpenhvilen. Mens helsemyndighetene og redningsarbeidere rapporterer om de tragiske tapene av menneskeliv, fastholder militæret sin begrunnelse knyttet til sikkerhetssituasjonen og kampen mot terrorisme. Situasjonen understreker den vedvarende og alvorlige humanitære krisen i området, hvor sivilbefolkningen igjen rammes hardest av de militære aksjonene som gjennomføres trass i tidligere avtaler om stans i kamphandlingene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "geopolitikk",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/tretten-drept-i-gaza-1.18099198",
+            "title": "Tretten drept i Gaza",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:52:15+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/GPQoO6/14-drept-i-gaza-blant-dem-en-familie-paa-sju?utm_medium=rss",
+            "title": "14 drept i Gaza – blant dem en familie på sju",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:33:18+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/nyheter/13-drept-i-gaza-blant-dem-en-familie-pa-sju/s/80-95-381270",
+            "title": "13 drept i Gaza – blant dem en familie på sju",
+            "is_secondary": false,
+            "published_at": "2027-01-01T12:50:52+00:00"
+          },
+          {
+            "source_name": "BBC",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+            "is_secondary": false,
+            "published_at": "2027-01-01T11:03:29+00:00"
+          },
+          {
+            "source_name": "New York Times",
+            "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+            "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:39:47+00:00"
+          },
+          {
+            "source_name": "France 24",
+            "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+            "title": "14 killed in Israeli strikes on Gaza",
+            "is_secondary": false,
+            "published_at": "2027-01-01T11:43:12+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 6,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "bc15201d7f018228",
+        "continued_from": null,
+        "headline": "Skatteetaten avviser påstander om utbredt fryktkultur",
+        "ingress": "Tre veteraner i Skatteetaten hevder det hersker en fryktkultur der ansatte ikke tør å si sin mening, noe etaten avviser.",
+        "summary": "Tre erfarne veteraner i Skatteetaten retter sterk kritikk mot arbeidsmiljøet og hevder at det eksisterer en fryktkultur internt i etaten. Ifølge disse kildene tør ikke de ansatte å si hva de mener om driften og forholdene på arbeidsplassen. På den annen side kjenner ikke Skatteetaten seg igjen i denne virkelighetsbeskrivelsen. Etaten viser til interne undersøkelser og rapporter som tvert imot indikerer at de ansatte opplever god psykologisk trygghet i organisasjonen. Saken belyser en uenighet om hvordan arbeidsmiljøet og ytringsklimaet faktisk fungerer i praksis. Det foreligger her to ulike oppfatninger av situasjonen, der kritikernes vurdering står i kontrast til etatens egne offisielle målinger av trivsel og trygghet blant de ansatte. Mens varslerne eller veteranene peker på en kultur preget av frykt for å ytre seg, baserer ledelsen eller etaten sin respons på systematiske tilbakemeldinger fra staben. Det er dermed et sprik mellom den interne opplevelsen som formidles av kritikerne og de tallene etaten selv legger til grunn for sitt personalarbeid.",
+        "content_type": "reportasje",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/arbeidsliv/tar-oppgjor-med-pastatt-fryktkultur-i-skatteetaten/2-1-2094398",
+            "title": "Tar oppgjør med påstått fryktkultur i Skatteetaten",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:20:12+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "862bef04ca28e74e",
+        "continued_from": null,
+        "headline": "Ekspert advarer mot Donald Trumps mulige Iran-planer",
+        "ingress": "Amerikanske medier melder at Trump vurderer nye angrep mot Iran, noe en ekspert advarer mot.",
+        "summary": "Ifølge rapporter i amerikanske medier vurderer USAs president Donald Trump å iverksette nye militære angrep mot Iran. Denne utviklingen har vakt oppmerksomhet internasjonalt. En ekspert som har uttalt seg om saken, vurderer imidlertid disse planene som lite hensiktsmessige. Analytikeren advarer om at slike handlinger kan slå tilbake på presidenten selv og føre til uønskede konsekvenser for amerikanske interesser. Det understrekes at denne vurderingen representerer en faglig analyse av situasjonen, og ikke en bekreftelse på konkrete militære trekk som allerede er gjennomført. Rapporteringen baserer seg på foreløpige opplysninger fra amerikanske medier om administrasjonens mulige planer. Ekspertens synspunkt fungerer som et kritisk blikk på den påståtte strategien overfor Iran, og peker på potensielle risikoer ved en opptrapping av konflikten. Dermed fremstår saken primært som en vurdering av politisk og militær risiko knyttet til ryktene om USAs fremtidige handlemåte i Midtøsten, hvor man advarer mot motreaksjoner som kan ramme avsenderen selv.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "geopolitikk",
+        "secondary_tags": [
+          "sikkerhet_forsvar",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19573347",
+            "title": "Mener Trumps nye Iran-planer kan slå tilbake på ham",
+            "is_secondary": false,
+            "published_at": "2027-01-01T05:08:56+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "25c2edc2b827b843",
+        "continued_from": null,
+        "headline": "Børsfall på Wall Street på årets siste handelsdag",
+        "ingress": "Wall Street falt markant på årets siste handelsdag, tynget av renteutsiktene.",
+        "summary": "De amerikanske børsene på Wall Street opplevde en tung avslutning på året da handelen stengte for siste gang. Ifølge en allokeringssjef var det knyttet forklaringer til usikkerhet rundt de fremtidige renteutsiktene som tynget markedet. Både E24 og Dagens Næringsliv melder om et markant fall, og E24 peker i tillegg på at USA-børsene ble hengt etter av Oslo Børs gjennom året 2026, og at året samlet sett bød på den dårligste utviklingen siden 2022. Samtidig som det generelle markedet falt tungt, var det enkelte unntak; blant annet opplevde en ikke spesifisert kobberkjempe en bratt stigning på samme handelsdag. Fallet bekreftes gjennom børstall og markedsrapporter for årets siste dag. Analytikere og eksperter har forsøkt å forklare nedgangen med makroøkonomiske faktorer som renteforventninger, noe som preget stemningen blant investorene på Wall Street. Den samlede utviklingen viser at de amerikanske aksjemarkedene avsluttet året i moll, i kontrast til enkelte enkeltaksjer som skilte seg positivt ut med sterk kursvekst til tross for det generelle børsfallet som rammet de bredere indeksene ved årsskiftet.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/bors/wall-street/wall-street-falt-tungt-pa-arets-siste-handelsdag-kobberkjempe-steg-bratt/2-1-2094429",
+            "title": "Wall Street falt tungt på årets siste handelsdag – kobberkjempe steg bratt",
+            "is_secondary": false,
+            "published_at": "2026-12-31T14:31:44+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start?utm_medium=rss",
+            "title": "Wall Street falt markant på årets siste handelsdag",
+            "is_secondary": false,
+            "published_at": "2026-12-31T14:30:58+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "27533cc6a6ad3fa1",
+        "continued_from": null,
+        "headline": "Infront rammet av sikkerhetshendelse – påloggingsopplysninger kan være på avveier",
+        "ingress": "Selskapet Infront melder om en sikkerhetshendelse og har satt i gang tiltak.",
+        "summary": "Selskapet Infront har blitt rammet av det de selv definerer som en «sikkerhetshendelse». Dette kommer fram på selskapets egne nettsider, hvor det opplyses om at situasjonen har blitt tatt alvorlig og at nødvendige tiltak umiddelbart er iverksatt for å håndtere hendelsen. Konsekvensen av hendelsen er at sensitive data kan ha blitt kompromittert; nærmere bestemt opplyser selskapet at påloggingsopplysninger kan ha kommet på avveier. Informasjonen er basert på Infronts egne meldinger om saken. Det er foreløpig ikke kjent nøyaktig hvor mange brukere som er rammet, eller hvilke konkrete følger dette vil få for sikkerheten til systemene deres på sikt, utover at selskapet selv har bekreftet hendelsen og igangsatt opprydnings- og sikringsarbeid. Saken fremstår som en bekreftet digital hendelse der potensialet for lekkasje av innloggingsdetaljer står sentralt, og hvor selskapet forsøker å begrense skadeomfanget gjennom de iverksatte tiltakene. Brukere og kunder oppfordres trolig til å være oppmerksomme på situasjonen i tråd med vanlige prosedyrer ved slike tekniske sikkerhetsbrudd som dette.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "rom_cyber",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/teknologi/cyberangrep/infront-melder-om-sikkerhetshendelse-har-iverksatt-tiltak/2-1-2094448",
+            "title": "Infront melder om «sikkerhetshendelse» – har iverksatt tiltak",
+            "is_secondary": false,
+            "published_at": "2026-12-31T18:38:48+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "1ddab083f6794013",
+        "continued_from": null,
+        "headline": "Historisk tobakksforbud innført for å skape røykfri generasjon",
+        "ingress": "Storbritannia har innført et livslangt tobakksforbud for å forhindre avhengighet hos unge.",
+        "summary": "Et historisk generasjonsforbud mot tobakk har trådt i kraft i Storbritannia, med mål om å skape landets første helt røykfrie generasjon. Det nye regelverket innebærer at britiske barn som omfattes av ordningen, aldri vil få adgang til å kjøpe tobakk på lovlig vis, selv når de blir voksne. Ifølge landets helseminister er hensikten bak tiltaket å forhindre at nikotinavhengighet slår rot hos oppkjøpende årskull før den rekker å utvikle seg. Myndighetene fremhever dette som et sentralt grep i folkehelsearbeidet. Beslutningen har vakt oppmerksomhet internasjonalt som et av de strengeste tiltakene mot tobakk som noen gang er iverksatt. Det er en bekreftet politisk reform som nå rulles ut i praksis, støttet av argumenter om langsiktige helsegevinster for befolkningen. Samtidig innebærer dette en markant innskrenkning av fremtidig personlig valgfrihet for de berørte generasjonene, noe som understreker alvoret i myndighetenes strategi for å få ned røykingen. Med introduksjonen av dette forbudet tar britisk politikk et radikalt steg for å fase ut tobakkssalget for framtidige voksne borgere permanent.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
+            "title": "Nå har britenes livslange tobakks­salgsforbud startet",
+            "is_secondary": false,
+            "published_at": "2027-01-01T12:45:02+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/0v4Mg6/i-dag-trer-et-historisk-forbud-i-kraft?utm_medium=rss",
+            "title": "I dag trer et historisk forbud i kraft",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:22:45+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/nyheter/britene-ruller-ut-generasjonsforbud-mot-tobakk/s/80-95-381393",
+            "title": "Britene ruller ut generasjonsforbud mot tobakk",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:29:31+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "c51455189b773ea7",
+        "continued_from": null,
+        "headline": "Seks drept under nyttårsvâpenhvilen",
+        "ingress": "Seks sivile er drept og 15 personer såret som følge av russiske angrep under våpenhvilen som startet 30. desember.",
+        "summary": "Ifølge bekreftede opplysninger fra den ukrainske generalstaben er seks sivile drept og 15 personer såret i russiske angrep siden en våpenhvile ble innledet 30. desember. Ukraina melder å ha registrert store mengder angrep, der tallet på registrerte droneangrep og beskytninger er betydelig. Ukrainske myndigheter legger ansvaret for bruddene på Russland. På den annen side hevder Russland at det er Ukraina som står bak en rekke brudd på avtalen. Saken er basert på offisielle meldinger fra ukrainsk hold og gjenspeiler de motstridende påstandene fra partene i konflikten om hvem som har brutt våpenhvilen. Nøkterne nyhetsrapporter fra flere medier peker på det høye antallet registrerte hendelser, men det foreligger ulike versjoner av hendelsesforløpet og hvem som har initiert angrepene i denne perioden. Situasjonen på bakken er fortsatt svært spent, og det er krevende å få uavhengig verifikasjon av alle enkelthendelser som blir rapportert fra de stridende partene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "geopolitikk",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
+            "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T07:55:44+00:00"
+          },
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+            "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:31:27+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/okonomi/i/aGW5KO/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+            "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:31:43+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "782745f8e3d0e6d3",
+        "continued_from": null,
+        "headline": "NHO: Vernet av ansatte har gått for langt",
+        "ingress": "NHO mener arbeidsgiververnet har blitt for stramt etter en ny rapport fra Wiersholm.",
+        "summary": "En fersk rapport fra advokatselskapet Wiersholm konkluderer med at arbeidstakervernet har blitt markant styrket de siste tjue årene i Norge. I lys av dette kommer NHO med en klar vurdering og meningsytring om at vernet av ansatte har gått for langt, noe de mener fører til at det har blitt mer krevende å være arbeidsgiver. Ifølge NHO gir dagens regelverk for lite fleksibilitet for bedriftene i hverdagen. Denne typen innhold er en vurdering og en politisk-økonomisk meningsytring fra arbeidsgiverorganisasjonens side, og ikke en nøytral nyhetshendelse i tradisjonell forstand. Organisasjonens analyse av situasjonen vektlegger næringslivets behov for større omstillingsdyktighet og en enklere personalforvaltning, i kontrast til det styrkede stillingsvernet som fagbevegelsen og arbeidstakersiden tradisjonelt har kjempet fram. Rapporten fra Wiersholm danner det faktiske grunnlaget for diskusjonen, men NHOs utspill er en spisset politisk og strategisk posisjonering i debatten om det norske arbeidslivets framtidige rammevilkår og reguleringer.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/politikk/nho-mener-vernet-av-ansatte-er-gatt-for-langt-for-lite-fleksibilitet/2-1-2091801",
+            "title": "NHO mener vernet av ansatte er gått for langt: – For lite fleksibilitet",
+            "is_secondary": false,
+            "published_at": "2027-01-01T09:00:21+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "8c819fcb19555765",
+        "continued_from": null,
+        "headline": "Tidenes bilår i Norge før momsøkning",
+        "ingress": "Rekordmange biler ble registrert i 2026 forå unngå avgiftsendringer.",
+        "summary": "Statistikken viser at det aldri tidligere har blitt solgt så mange nye personbiler i Norge som i løpet av 2026. Det hektiske kjøpemønsteret ble i hovedsak utløst av at nordmenn ville sikre seg bil før en varslet momsøkning og strengere avgifter trådte i kraft. Sluttspurten ble særlig intens i desember, da det alene ble registrert over 40.000 nye kjøretøy. Tallene viser samtidig interessante endringer i markedsdynamikken. Blant annet opplevde Tesla å tape markedsandeler i denne rekordperioden, til tross for det høye totale volumet. Samtidig kunne importører og aktører som satser på kinesiske bilmerker juble over sterke salgstall, ettersom mange forbrukere valgte alternativer fra Kina da de skulle ha ny bil før årsskiftet. Analytikere peker på at avgiftsendringene fungerte som en kraftig gasspedal for bilsalget gjennom hele året, med desember som den absolutte toppen. Denne forskjøvne etterspørselen har gitt bilbransjen et historisk høyt volum, men skaper samtidig usikkerhet rundt salgsutviklingen for de kommende månedene ettersom innkjøpene ble framskyndet.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [
+          "norsk_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/handel/bil/ofv/drammen/bilrekord-i-2026-for-momsokning-tesla-mistet-markedsandeler/2-1-2094176",
+            "title": "Bilrekord i 2026 før momsøkning – Tesla mistet markedsandeler",
+            "is_secondary": false,
+            "published_at": "2027-01-01T12:15:00+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/okonomi/tidenes-bilar-i-norge-kineserne-kan-juble/s/80-95-381366",
+            "title": "Tidenes bilår i Norge - kineserne kan juble",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:24:04+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "7e929a225db6566f",
+        "continued_from": null,
+        "headline": "California avviser massebenåding av dødsdømte",
+        "ingress": "Høyesterett i California har sagt nei til å omgire dommer.",
+        "summary": "Høyesterett i California har formelt avvist et forslag om å omgjøre et stort antall dødsdommer til fengselsdommer i delstaten. Det var avtroppende guvernør Gavin Newsom fra Demokratene som hadde tatt initiativ til å få omgjort dommene til livstid for en stor gruppe innsatte. Avgjørelsen fra domstolen omfatter om lag 70 prosent av de totalt 547 fangene som befinner seg på delstatens avdeling for dødsdømte, ifølge opplysninger fra The New York Times. Newsom, som går av som guvernør 4. januar, har ved flere anledninger blitt trukket fram i mediene som en potensiell og aktuell presidentkandidat for Demokratene foran valget i 2028. Avvisningen fra høyesterett innebærer at den rettslige statusen for disse fangene forblir uendret enn så lenge, til tross for det politiske presset og ønsket fra avtroppende ledelse om å lempe på straffene. Analytikere ser på saken som et tilbakeslag for Newsoms liberale straffepolitikk helt på tampen av hans regjeringstid som guvernør, samtidig som oppmerksomheten nå rettes mot hans videre politiske framtid på nasjonalt nivå i USA.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/california-sier-nei-til-massebenading-av-dodsdomte-1.18099194",
+            "title": "California sier nei til massebenåding av dødsdømte",
+            "is_secondary": false,
+            "published_at": "2027-01-01T04:59:16+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "bc763fce4fdac47e",
+        "continued_from": null,
+        "headline": "Trump: Fikk etterretning om mulige droneangrep mot Mar-a-Lago",
+        "ingress": "Donald Trump sier israelsk etterretning advarte om cubanske droner.",
+        "summary": "Den amerikanske presidenten Donald Trump opplyser i et intervju med NBC News at han mottok etterretningsinformasjon fra Israel om at cubanske droner kunne bli sendt som angrep mot hans private residens Mar-a-Lago i Palm Beach i Florida. Nyhetsbyrået Reuters har tidligere brakt lignende opplysninger basert på lekkasjer fra anonyme kilder. Trump selv uttrykker i intervjuet at situasjonen ikke utgjorde noen reell fare fordi administrasjonen var kjent med trusselen på forhånd. Han roser det amerikanske forsvaret og understreker at forhåndskunnskapen var avgjørende for sikkerheten. – Det er ikke farlig så lenge vi vet om det, uttalte Trump, og la til at landet har et utmerket forsvar som ville ha avverget situasjonen. Saken baserer seg på uttalelser fra presidenten og tidligere medierapporter basert på unevnte kilder. Det foreligger ingen uavhengig bekreftelse på selve etterretningsinformasjonen eller eventuelle planer om droneangrep fra Cuba, og uttalelsene må sees i lys av USAs komplekse sikkerhetspolitiske situasjon og forhold til nabolandene i regionen.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "geopolitikk",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
+            "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+            "is_secondary": false,
+            "published_at": "2027-01-01T04:36:25+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "95f6bc6fb2fbe798",
+        "continued_from": null,
+        "headline": "Eldrebølgen: Pårørende knekker sammen i hverdagen",
+        "ingress": "Overlege Gunhild Ag slår alarm om pårørende som sliter.",
+        "summary": "Overlege Gunhild Ag retter et sterkt fokus mot konsekvensene av den demografiske eldrebølgen i Norge. Gjennom sitt arbeid ser hun et økende antall pårørende til eldre og syke mennesker som opplever at hverdagen har blitt fullstendig uhåndterlig, og som til slutt knekker sammen under presset. Denne typen innhold er en faglig basert bekymringsmelding og en vurdering av situasjonen i helse- og omsorgssektoren, heller enn en tradisjonell nøytral nyhetsrapport. Ag påpeker at presset på de nære omsorgspersonene er for stort, og at dagens offentlige støtteapparater og helsetjenester ikke fanger opp de pårørende på en tilfredsstillende måte. Analysen som presenteres peker på en alvorlig systemsvikt der den uformelle omsorgen som utføres av familie og venner, blir en skjult bærebjelke som tærrer kraftig på helsen til enkeltmennesker. Dette skaper et sterkt debattgrunnlag om hvordan framtidens eldreomsorg i Norge må organiseres for å forhindre at omsorgspersonene selv blir syke av påkjenningen, og setter søkelyset på et økende gap mellom det offentlige tilbudet og den faktiske omsorgsbyrden i familiene.",
+        "content_type": "reportasje",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/helse/i/j3dE5e/overlege-paaroerende-i-eldreomsorgen-knekker-sammen?utm_medium=rss",
+            "title": "Eldrebølgen: – Pårørende knekker sammen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T10:24:27+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      }
+    ],
+    "displayed_stories": [
+      {
+        "story_id": "79883717b768e6f2",
+        "continued_from": null,
+        "headline": "Minst 13 drept i nye israelske angrep mot Gaza",
+        "ingress": "Flere mennesker, deriblant barn, er drept i israelske luftangrep og skyting på Gazastripen første nyttårsdag.",
+        "summary": "Lokale redningsmyndigheter og internasjonale medier melder at mellom 13 og 14 palestinere er drept i israelske angrep på den okkuperte Gazastripen første nyttårsdag. Blant de drepte er det meldt om barn og en familie på sju. Det israelske militæret har bekreftet at de har utført luftangrep mot blant annet Deir al-Balah og Gaza by, og hevder at operasjonene var rettet mot terrorister og militante. Angrepene skjer til tross for at partene inngikk en våpenhvile i oktober 2025, og situasjonen fortsetter å kreve menneskeliv etter at Gadi Eisenkot tok over som statsminister etter Benjamin Netanyahu. Ifølge tilgjengelige tall har dødstallene steget betydelig siden konflikten skjerpet seg. Kilder opplyser at angrepene har funnet sted på tvers av enklaven, noe som skaper stor usikkerhet rundt befolkningens sikkerhet og den skjøre våpenhvilen. Mens helsemyndighetene og redningsarbeidere rapporterer om de tragiske tapene av menneskeliv, fastholder militæret sin begrunnelse knyttet til sikkerhetssituasjonen og kampen mot terrorisme. Situasjonen understreker den vedvarende og alvorlige humanitære krisen i området, hvor sivilbefolkningen igjen rammes hardest av de militære aksjonene som gjennomføres trass i tidligere avtaler om stans i kamphandlingene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "geopolitikk",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/tretten-drept-i-gaza-1.18099198",
+            "title": "Tretten drept i Gaza",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:52:15+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/GPQoO6/14-drept-i-gaza-blant-dem-en-familie-paa-sju?utm_medium=rss",
+            "title": "14 drept i Gaza – blant dem en familie på sju",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:33:18+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/nyheter/13-drept-i-gaza-blant-dem-en-familie-pa-sju/s/80-95-381270",
+            "title": "13 drept i Gaza – blant dem en familie på sju",
+            "is_secondary": false,
+            "published_at": "2027-01-01T12:50:52+00:00"
+          },
+          {
+            "source_name": "BBC",
+            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+            "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+            "is_secondary": false,
+            "published_at": "2027-01-01T11:03:29+00:00"
+          },
+          {
+            "source_name": "New York Times",
+            "link": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+            "title": "Israeli Strikes Kill 14 People in Gaza, Health Officials Say",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:39:47+00:00"
+          },
+          {
+            "source_name": "France 24",
+            "link": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza",
+            "title": "14 killed in Israeli strikes on Gaza",
+            "is_secondary": false,
+            "published_at": "2027-01-01T11:43:12+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 6,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "bc15201d7f018228",
+        "continued_from": null,
+        "headline": "Skatteetaten avviser påstander om utbredt fryktkultur",
+        "ingress": "Tre veteraner i Skatteetaten hevder det hersker en fryktkultur der ansatte ikke tør å si sin mening, noe etaten avviser.",
+        "summary": "Tre erfarne veteraner i Skatteetaten retter sterk kritikk mot arbeidsmiljøet og hevder at det eksisterer en fryktkultur internt i etaten. Ifølge disse kildene tør ikke de ansatte å si hva de mener om driften og forholdene på arbeidsplassen. På den annen side kjenner ikke Skatteetaten seg igjen i denne virkelighetsbeskrivelsen. Etaten viser til interne undersøkelser og rapporter som tvert imot indikerer at de ansatte opplever god psykologisk trygghet i organisasjonen. Saken belyser en uenighet om hvordan arbeidsmiljøet og ytringsklimaet faktisk fungerer i praksis. Det foreligger her to ulike oppfatninger av situasjonen, der kritikernes vurdering står i kontrast til etatens egne offisielle målinger av trivsel og trygghet blant de ansatte. Mens varslerne eller veteranene peker på en kultur preget av frykt for å ytre seg, baserer ledelsen eller etaten sin respons på systematiske tilbakemeldinger fra staben. Det er dermed et sprik mellom den interne opplevelsen som formidles av kritikerne og de tallene etaten selv legger til grunn for sitt personalarbeid.",
+        "content_type": "reportasje",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/arbeidsliv/tar-oppgjor-med-pastatt-fryktkultur-i-skatteetaten/2-1-2094398",
+            "title": "Tar oppgjør med påstått fryktkultur i Skatteetaten",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:20:12+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "862bef04ca28e74e",
+        "continued_from": null,
+        "headline": "Ekspert advarer mot Donald Trumps mulige Iran-planer",
+        "ingress": "Amerikanske medier melder at Trump vurderer nye angrep mot Iran, noe en ekspert advarer mot.",
+        "summary": "Ifølge rapporter i amerikanske medier vurderer USAs president Donald Trump å iverksette nye militære angrep mot Iran. Denne utviklingen har vakt oppmerksomhet internasjonalt. En ekspert som har uttalt seg om saken, vurderer imidlertid disse planene som lite hensiktsmessige. Analytikeren advarer om at slike handlinger kan slå tilbake på presidenten selv og føre til uønskede konsekvenser for amerikanske interesser. Det understrekes at denne vurderingen representerer en faglig analyse av situasjonen, og ikke en bekreftelse på konkrete militære trekk som allerede er gjennomført. Rapporteringen baserer seg på foreløpige opplysninger fra amerikanske medier om administrasjonens mulige planer. Ekspertens synspunkt fungerer som et kritisk blikk på den påståtte strategien overfor Iran, og peker på potensielle risikoer ved en opptrapping av konflikten. Dermed fremstår saken primært som en vurdering av politisk og militær risiko knyttet til ryktene om USAs fremtidige handlemåte i Midtøsten, hvor man advarer mot motreaksjoner som kan ramme avsenderen selv.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "geopolitikk",
+        "secondary_tags": [
+          "sikkerhet_forsvar",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "TV2",
+            "link": "https://www.tv2.no/a/19573347",
+            "title": "Mener Trumps nye Iran-planer kan slå tilbake på ham",
+            "is_secondary": false,
+            "published_at": "2027-01-01T05:08:56+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "25c2edc2b827b843",
+        "continued_from": null,
+        "headline": "Børsfall på Wall Street på årets siste handelsdag",
+        "ingress": "Wall Street falt markant på årets siste handelsdag, tynget av renteutsiktene.",
+        "summary": "De amerikanske børsene på Wall Street opplevde en tung avslutning på året da handelen stengte for siste gang. Ifølge en allokeringssjef var det knyttet forklaringer til usikkerhet rundt de fremtidige renteutsiktene som tynget markedet. Både E24 og Dagens Næringsliv melder om et markant fall, og E24 peker i tillegg på at USA-børsene ble hengt etter av Oslo Børs gjennom året 2026, og at året samlet sett bød på den dårligste utviklingen siden 2022. Samtidig som det generelle markedet falt tungt, var det enkelte unntak; blant annet opplevde en ikke spesifisert kobberkjempe en bratt stigning på samme handelsdag. Fallet bekreftes gjennom børstall og markedsrapporter for årets siste dag. Analytikere og eksperter har forsøkt å forklare nedgangen med makroøkonomiske faktorer som renteforventninger, noe som preget stemningen blant investorene på Wall Street. Den samlede utviklingen viser at de amerikanske aksjemarkedene avsluttet året i moll, i kontrast til enkelte enkeltaksjer som skilte seg positivt ut med sterk kursvekst til tross for det generelle børsfallet som rammet de bredere indeksene ved årsskiftet.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/bors/wall-street/wall-street-falt-tungt-pa-arets-siste-handelsdag-kobberkjempe-steg-bratt/2-1-2094429",
+            "title": "Wall Street falt tungt på årets siste handelsdag – kobberkjempe steg bratt",
+            "is_secondary": false,
+            "published_at": "2026-12-31T14:31:44+00:00"
+          },
+          {
+            "source_name": "E24",
+            "link": "https://e24.no/boers-og-finans/i/j3zowo/aarets-siste-handelsdag-paa-wall-street-rykker-nedover-fra-start?utm_medium=rss",
+            "title": "Wall Street falt markant på årets siste handelsdag",
+            "is_secondary": false,
+            "published_at": "2026-12-31T14:30:58+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "27533cc6a6ad3fa1",
+        "continued_from": null,
+        "headline": "Infront rammet av sikkerhetshendelse – påloggingsopplysninger kan være på avveier",
+        "ingress": "Selskapet Infront melder om en sikkerhetshendelse og har satt i gang tiltak.",
+        "summary": "Selskapet Infront har blitt rammet av det de selv definerer som en «sikkerhetshendelse». Dette kommer fram på selskapets egne nettsider, hvor det opplyses om at situasjonen har blitt tatt alvorlig og at nødvendige tiltak umiddelbart er iverksatt for å håndtere hendelsen. Konsekvensen av hendelsen er at sensitive data kan ha blitt kompromittert; nærmere bestemt opplyser selskapet at påloggingsopplysninger kan ha kommet på avveier. Informasjonen er basert på Infronts egne meldinger om saken. Det er foreløpig ikke kjent nøyaktig hvor mange brukere som er rammet, eller hvilke konkrete følger dette vil få for sikkerheten til systemene deres på sikt, utover at selskapet selv har bekreftet hendelsen og igangsatt opprydnings- og sikringsarbeid. Saken fremstår som en bekreftet digital hendelse der potensialet for lekkasje av innloggingsdetaljer står sentralt, og hvor selskapet forsøker å begrense skadeomfanget gjennom de iverksatte tiltakene. Brukere og kunder oppfordres trolig til å være oppmerksomme på situasjonen i tråd med vanlige prosedyrer ved slike tekniske sikkerhetsbrudd som dette.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "rom_cyber",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "cyber",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/teknologi/cyberangrep/infront-melder-om-sikkerhetshendelse-har-iverksatt-tiltak/2-1-2094448",
+            "title": "Infront melder om «sikkerhetshendelse» – har iverksatt tiltak",
+            "is_secondary": false,
+            "published_at": "2026-12-31T18:38:48+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "1ddab083f6794013",
+        "continued_from": null,
+        "headline": "Historisk tobakksforbud innført for å skape røykfri generasjon",
+        "ingress": "Storbritannia har innført et livslangt tobakksforbud for å forhindre avhengighet hos unge.",
+        "summary": "Et historisk generasjonsforbud mot tobakk har trådt i kraft i Storbritannia, med mål om å skape landets første helt røykfrie generasjon. Det nye regelverket innebærer at britiske barn som omfattes av ordningen, aldri vil få adgang til å kjøpe tobakk på lovlig vis, selv når de blir voksne. Ifølge landets helseminister er hensikten bak tiltaket å forhindre at nikotinavhengighet slår rot hos oppkjøpende årskull før den rekker å utvikle seg. Myndighetene fremhever dette som et sentralt grep i folkehelsearbeidet. Beslutningen har vakt oppmerksomhet internasjonalt som et av de strengeste tiltakene mot tobakk som noen gang er iverksatt. Det er en bekreftet politisk reform som nå rulles ut i praksis, støttet av argumenter om langsiktige helsegevinster for befolkningen. Samtidig innebærer dette en markant innskrenkning av fremtidig personlig valgfrihet for de berørte generasjonene, noe som understreker alvoret i myndighetenes strategi for å få ned røykingen. Med introduksjonen av dette forbudet tar britisk politikk et radikalt steg for å fase ut tobakkssalget for framtidige voksne borgere permanent.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/M514vr/naa-starter-britenes-livslange-tobakkssalgsforbud?utm_medium=rss",
+            "title": "Nå har britenes livslange tobakks­salgsforbud startet",
+            "is_secondary": false,
+            "published_at": "2027-01-01T12:45:02+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/verden/i/0v4Mg6/i-dag-trer-et-historisk-forbud-i-kraft?utm_medium=rss",
+            "title": "I dag trer et historisk forbud i kraft",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:22:45+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/nyheter/britene-ruller-ut-generasjonsforbud-mot-tobakk/s/80-95-381393",
+            "title": "Britene ruller ut generasjonsforbud mot tobakk",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:29:31+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "c51455189b773ea7",
+        "continued_from": null,
+        "headline": "Seks drept under nyttårsvâpenhvilen",
+        "ingress": "Seks sivile er drept og 15 personer såret som følge av russiske angrep under våpenhvilen som startet 30. desember.",
+        "summary": "Ifølge bekreftede opplysninger fra den ukrainske generalstaben er seks sivile drept og 15 personer såret i russiske angrep siden en våpenhvile ble innledet 30. desember. Ukraina melder å ha registrert store mengder angrep, der tallet på registrerte droneangrep og beskytninger er betydelig. Ukrainske myndigheter legger ansvaret for bruddene på Russland. På den annen side hevder Russland at det er Ukraina som står bak en rekke brudd på avtalen. Saken er basert på offisielle meldinger fra ukrainsk hold og gjenspeiler de motstridende påstandene fra partene i konflikten om hvem som har brutt våpenhvilen. Nøkterne nyhetsrapporter fra flere medier peker på det høye antallet registrerte hendelser, men det foreligger ulike versjoner av hendelsesforløpet og hvem som har initiert angrepene i denne perioden. Situasjonen på bakken er fortsatt svært spent, og det er krevende å få uavhengig verifikasjon av alle enkelthendelser som blir rapportert fra de stridende partene.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "geopolitikk",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/ukrainske-myndigheter_-seks-drept-under-nyttarsvapenhvilen-1.18099197",
+            "title": "Ukrainske myndigheter: Seks drept under nyttårsvåpenhvilen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T07:55:44+00:00"
+          },
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/nyheter/i/oM6jwW/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+            "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:31:27+00:00"
+          },
+          {
+            "source_name": "Aftenposten",
+            "link": "https://www.aftenposten.no/okonomi/i/aGW5KO/ukraina-seks-drept-under-nyttaarsvaapenhvilen?utm_medium=rss",
+            "title": "Ukraina: Seks drept under nyttårsvåpenhvilen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T08:31:43+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 3,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "782745f8e3d0e6d3",
+        "continued_from": null,
+        "headline": "NHO: Vernet av ansatte har gått for langt",
+        "ingress": "NHO mener arbeidsgiververnet har blitt for stramt etter en ny rapport fra Wiersholm.",
+        "summary": "En fersk rapport fra advokatselskapet Wiersholm konkluderer med at arbeidstakervernet har blitt markant styrket de siste tjue årene i Norge. I lys av dette kommer NHO med en klar vurdering og meningsytring om at vernet av ansatte har gått for langt, noe de mener fører til at det har blitt mer krevende å være arbeidsgiver. Ifølge NHO gir dagens regelverk for lite fleksibilitet for bedriftene i hverdagen. Denne typen innhold er en vurdering og en politisk-økonomisk meningsytring fra arbeidsgiverorganisasjonens side, og ikke en nøytral nyhetshendelse i tradisjonell forstand. Organisasjonens analyse av situasjonen vektlegger næringslivets behov for større omstillingsdyktighet og en enklere personalforvaltning, i kontrast til det styrkede stillingsvernet som fagbevegelsen og arbeidstakersiden tradisjonelt har kjempet fram. Rapporten fra Wiersholm danner det faktiske grunnlaget for diskusjonen, men NHOs utspill er en spisset politisk og strategisk posisjonering i debatten om det norske arbeidslivets framtidige rammevilkår og reguleringer.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [
+          "okonomi_makro"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/politikk/nho-mener-vernet-av-ansatte-er-gatt-for-langt-for-lite-fleksibilitet/2-1-2091801",
+            "title": "NHO mener vernet av ansatte er gått for langt: – For lite fleksibilitet",
+            "is_secondary": false,
+            "published_at": "2027-01-01T09:00:21+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "8c819fcb19555765",
+        "continued_from": null,
+        "headline": "Tidenes bilår i Norge før momsøkning",
+        "ingress": "Rekordmange biler ble registrert i 2026 forå unngå avgiftsendringer.",
+        "summary": "Statistikken viser at det aldri tidligere har blitt solgt så mange nye personbiler i Norge som i løpet av 2026. Det hektiske kjøpemønsteret ble i hovedsak utløst av at nordmenn ville sikre seg bil før en varslet momsøkning og strengere avgifter trådte i kraft. Sluttspurten ble særlig intens i desember, da det alene ble registrert over 40.000 nye kjøretøy. Tallene viser samtidig interessante endringer i markedsdynamikken. Blant annet opplevde Tesla å tape markedsandeler i denne rekordperioden, til tross for det høye totale volumet. Samtidig kunne importører og aktører som satser på kinesiske bilmerker juble over sterke salgstall, ettersom mange forbrukere valgte alternativer fra Kina da de skulle ha ny bil før årsskiftet. Analytikere peker på at avgiftsendringene fungerte som en kraftig gasspedal for bilsalget gjennom hele året, med desember som den absolutte toppen. Denne forskjøvne etterspørselen har gitt bilbransjen et historisk høyt volum, men skaper samtidig usikkerhet rundt salgsutviklingen for de kommende månedene ettersom innkjøpene ble framskyndet.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "okonomi_makro",
+        "secondary_tags": [
+          "norsk_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "DN",
+            "link": "https://www.dn.no/handel/bil/ofv/drammen/bilrekord-i-2026-for-momsokning-tesla-mistet-markedsandeler/2-1-2094176",
+            "title": "Bilrekord i 2026 før momsøkning – Tesla mistet markedsandeler",
+            "is_secondary": false,
+            "published_at": "2027-01-01T12:15:00+00:00"
+          },
+          {
+            "source_name": "Nettavisen",
+            "link": "https://www.nettavisen.no/okonomi/tidenes-bilar-i-norge-kineserne-kan-juble/s/80-95-381366",
+            "title": "Tidenes bilår i Norge - kineserne kan juble",
+            "is_secondary": false,
+            "published_at": "2027-01-01T13:24:04+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 2,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "7e929a225db6566f",
+        "continued_from": null,
+        "headline": "California avviser massebenåding av dødsdømte",
+        "ingress": "Høyesterett i California har sagt nei til å omgire dommer.",
+        "summary": "Høyesterett i California har formelt avvist et forslag om å omgjøre et stort antall dødsdommer til fengselsdommer i delstaten. Det var avtroppende guvernør Gavin Newsom fra Demokratene som hadde tatt initiativ til å få omgjort dommene til livstid for en stor gruppe innsatte. Avgjørelsen fra domstolen omfatter om lag 70 prosent av de totalt 547 fangene som befinner seg på delstatens avdeling for dødsdømte, ifølge opplysninger fra The New York Times. Newsom, som går av som guvernør 4. januar, har ved flere anledninger blitt trukket fram i mediene som en potensiell og aktuell presidentkandidat for Demokratene foran valget i 2028. Avvisningen fra høyesterett innebærer at den rettslige statusen for disse fangene forblir uendret enn så lenge, til tross for det politiske presset og ønsket fra avtroppende ledelse om å lempe på straffene. Analytikere ser på saken som et tilbakeslag for Newsoms liberale straffepolitikk helt på tampen av hans regjeringstid som guvernør, samtidig som oppmerksomheten nå rettes mot hans videre politiske framtid på nasjonalt nivå i USA.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "internasjonal_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/california-sier-nei-til-massebenading-av-dodsdomte-1.18099194",
+            "title": "California sier nei til massebenåding av dødsdømte",
+            "is_secondary": false,
+            "published_at": "2027-01-01T04:59:16+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "bc763fce4fdac47e",
+        "continued_from": null,
+        "headline": "Trump: Fikk etterretning om mulige droneangrep mot Mar-a-Lago",
+        "ingress": "Donald Trump sier israelsk etterretning advarte om cubanske droner.",
+        "summary": "Den amerikanske presidenten Donald Trump opplyser i et intervju med NBC News at han mottok etterretningsinformasjon fra Israel om at cubanske droner kunne bli sendt som angrep mot hans private residens Mar-a-Lago i Palm Beach i Florida. Nyhetsbyrået Reuters har tidligere brakt lignende opplysninger basert på lekkasjer fra anonyme kilder. Trump selv uttrykker i intervjuet at situasjonen ikke utgjorde noen reell fare fordi administrasjonen var kjent med trusselen på forhånd. Han roser det amerikanske forsvaret og understreker at forhåndskunnskapen var avgjørende for sikkerheten. – Det er ikke farlig så lenge vi vet om det, uttalte Trump, og la til at landet har et utmerket forsvar som ville ha avverget situasjonen. Saken baserer seg på uttalelser fra presidenten og tidligere medierapporter basert på unevnte kilder. Det foreligger ingen uavhengig bekreftelse på selve etterretningsinformasjonen eller eventuelle planer om droneangrep fra Cuba, og uttalelsene må sees i lys av USAs komplekse sikkerhetspolitiske situasjon og forhold til nabolandene i regionen.",
+        "content_type": "nyhet",
+        "content_group": "redaksjonelt",
+        "main_category": "sikkerhet_forsvar",
+        "secondary_tags": [
+          "geopolitikk",
+          "internasjonal_politikk"
+        ],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "NRK",
+            "link": "https://www.nrk.no/nyheter/trump_-fikk-opplysninger-om-at-mar-a-lago-kunne-vaere-mal-for-droner-1.18099193",
+            "title": "Trump: Fikk opplysninger om at Mar-a-Lago kunne være mål for droner",
+            "is_secondary": false,
+            "published_at": "2027-01-01T04:36:25+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      },
+      {
+        "story_id": "95f6bc6fb2fbe798",
+        "continued_from": null,
+        "headline": "Eldrebølgen: Pårørende knekker sammen i hverdagen",
+        "ingress": "Overlege Gunhild Ag slår alarm om pårørende som sliter.",
+        "summary": "Overlege Gunhild Ag retter et sterkt fokus mot konsekvensene av den demografiske eldrebølgen i Norge. Gjennom sitt arbeid ser hun et økende antall pårørende til eldre og syke mennesker som opplever at hverdagen har blitt fullstendig uhåndterlig, og som til slutt knekker sammen under presset. Denne typen innhold er en faglig basert bekymringsmelding og en vurdering av situasjonen i helse- og omsorgssektoren, heller enn en tradisjonell nøytral nyhetsrapport. Ag påpeker at presset på de nære omsorgspersonene er for stort, og at dagens offentlige støtteapparater og helsetjenester ikke fanger opp de pårørende på en tilfredsstillende måte. Analysen som presenteres peker på en alvorlig systemsvikt der den uformelle omsorgen som utføres av familie og venner, blir en skjult bærebjelke som tærrer kraftig på helsen til enkeltmennesker. Dette skaper et sterkt debattgrunnlag om hvordan framtidens eldreomsorg i Norge må organiseres for å forhindre at omsorgspersonene selv blir syke av påkjenningen, og setter søkelyset på et økende gap mellom det offentlige tilbudet og den faktiske omsorgsbyrden i familiene.",
+        "content_type": "reportasje",
+        "content_group": "redaksjonelt",
+        "main_category": "norsk_politikk",
+        "secondary_tags": [],
+        "sub_priority": "ingen",
+        "sources": [
+          {
+            "source_name": "VG",
+            "link": "https://www.vg.no/helse/i/j3dE5e/overlege-paaroerende-i-eldreomsorgen-knekker-sammen?utm_medium=rss",
+            "title": "Eldrebølgen: – Pårørende knekker sammen",
+            "is_secondary": false,
+            "published_at": "2027-01-01T10:24:27+00:00"
+          }
+        ],
+        "distinct_editorial_source_count": 1,
+        "secondary_source_count": 0,
+        "comment_disclaimer": null
+      }
+    ],
+    "generated_at": "2027-01-01T14:57:39.886565+01:00",
+    "edition_date": "2027-01-01",
+    "edition_type": "evening",
+    "source_health": {
+      "status": "degraded",
+      "coverage": {
+        "configured_source_count": 28,
+        "desired_source_count": 40,
+        "checked_source_count": 28,
+        "usable_source_count": 24,
+        "missing_source_count": 16,
+        "failed_source_count": 1,
+        "known_unavailable_source_count": 12,
+        "usable_article_count": 194,
+        "undated_article_count": 6,
+        "future_article_count": 0,
+        "stale_article_count": 22
+      },
+      "sources": [
+        {
+          "source_id": "nrk",
+          "name": "NRK",
+          "url": "https://www.nrk.no/nyheter/siste.rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:12.292741+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T11:44:25+00:00",
+          "earliest_usable_published_at": "2026-12-31T23:35:52+00:00",
+          "latest_usable_published_at": "2027-01-01T11:44:25+00:00",
+          "error": null
+        },
+        {
+          "source_id": "dn",
+          "name": "DN",
+          "url": "https://services.dn.no/api/feed/rss/",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:12.656916+00:00",
+          "candidate_count": 10,
+          "usable_article_count": 10,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:20:12+00:00",
+          "earliest_usable_published_at": "2026-12-31T13:55:18+00:00",
+          "latest_usable_published_at": "2027-01-01T13:20:12+00:00",
+          "error": null
+        },
+        {
+          "source_id": "e24",
+          "name": "E24",
+          "url": "https://e24.no/rss2",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:13.478449+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 9,
+          "latest_published_at": "2027-01-01T12:48:10+00:00",
+          "earliest_usable_published_at": "2026-12-31T14:30:58+00:00",
+          "latest_usable_published_at": "2027-01-01T12:48:10+00:00",
+          "error": null
+        },
+        {
+          "source_id": "vg",
+          "name": "VG",
+          "url": "https://www.vg.no/rss/feed/",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:13.744669+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T12:45:02+00:00",
+          "earliest_usable_published_at": "2027-01-01T06:26:36+00:00",
+          "latest_usable_published_at": "2027-01-01T12:45:02+00:00",
+          "error": null
+        },
+        {
+          "source_id": "aftenposten",
+          "name": "Aftenposten",
+          "url": "https://www.aftenposten.no/rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:14.329320+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:29:54+00:00",
+          "earliest_usable_published_at": "2027-01-01T06:07:06+00:00",
+          "latest_usable_published_at": "2027-01-01T13:29:54+00:00",
+          "error": null
+        },
+        {
+          "source_id": "tv2",
+          "name": "TV2",
+          "url": "https://www.tv2.no/rss/nyheter/",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:14.768312+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T12:29:44+00:00",
+          "earliest_usable_published_at": "2026-12-31T20:18:19+00:00",
+          "latest_usable_published_at": "2027-01-01T12:29:44+00:00",
+          "error": null
+        },
+        {
+          "source_id": "nettavisen",
+          "name": "Nettavisen",
+          "url": "https://www.nettavisen.no/service/rich-rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:15.494155+00:00",
+          "candidate_count": 15,
+          "usable_article_count": 15,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:29:31+00:00",
+          "earliest_usable_published_at": "2027-01-01T11:21:24+00:00",
+          "latest_usable_published_at": "2027-01-01T13:29:31+00:00",
+          "error": null
+        },
+        {
+          "source_id": "di",
+          "name": "Dagens Industri",
+          "url": "https://www.di.se/rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:16.287920+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:13:09+00:00",
+          "earliest_usable_published_at": "2027-01-01T10:14:03+00:00",
+          "latest_usable_published_at": "2027-01-01T13:13:09+00:00",
+          "error": null
+        },
+        {
+          "source_id": "svd",
+          "name": "Svenska Dagbladet",
+          "url": "https://www.svd.se/feed/articles.rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:16.859736+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:37:59+00:00",
+          "earliest_usable_published_at": "2027-01-01T13:00:00+00:00",
+          "latest_usable_published_at": "2027-01-01T13:37:59+00:00",
+          "error": null
+        },
+        {
+          "source_id": "borsen",
+          "name": "Børsen",
+          "url": "https://borsen.dk/rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:17.425828+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:33:40+00:00",
+          "earliest_usable_published_at": "2027-01-01T10:19:55+00:00",
+          "latest_usable_published_at": "2027-01-01T13:33:40+00:00",
+          "error": null
+        },
+        {
+          "source_id": "politiken",
+          "name": "Politiken",
+          "url": "https://politiken.dk/rss/senestenyt.rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:18.098150+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:42:03+00:00",
+          "earliest_usable_published_at": "2027-01-01T10:45:23+00:00",
+          "latest_usable_published_at": "2027-01-01T13:42:03+00:00",
+          "error": null
+        },
+        {
+          "source_id": "kauppalehti",
+          "name": "Kauppalehti",
+          "url": "https://feeds.kauppalehti.fi/rss/main",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:18.182776+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:35:00+00:00",
+          "earliest_usable_published_at": "2027-01-01T08:05:00+00:00",
+          "latest_usable_published_at": "2027-01-01T13:35:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "hs",
+          "name": "Helsingin Sanomat",
+          "url": "https://www.hs.fi/rss/tuoreimmat.xml",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:18.780619+00:00",
+          "candidate_count": 7,
+          "usable_article_count": 7,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:30:00+00:00",
+          "earliest_usable_published_at": "2027-01-01T12:21:00+00:00",
+          "latest_usable_published_at": "2027-01-01T13:30:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "handelsblatt",
+          "name": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:18.910646+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:37:25+00:00",
+          "earliest_usable_published_at": "2027-01-01T12:33:08+00:00",
+          "latest_usable_published_at": "2027-01-01T13:37:25+00:00",
+          "error": null
+        },
+        {
+          "source_id": "faz",
+          "name": "FAZ",
+          "url": "https://www.faz.net/rss/aktuell/",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:19.055127+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:03:02+00:00",
+          "earliest_usable_published_at": "2027-01-01T10:16:24+00:00",
+          "latest_usable_published_at": "2027-01-01T13:03:02+00:00",
+          "error": null
+        },
+        {
+          "source_id": "ft",
+          "name": "Financial Times",
+          "url": "https://www.ft.com/rss/home",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:19.381791+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T11:17:08+00:00",
+          "earliest_usable_published_at": "2027-01-01T02:55:23+00:00",
+          "latest_usable_published_at": "2027-01-01T11:17:08+00:00",
+          "error": null
+        },
+        {
+          "source_id": "bbc",
+          "name": "BBC",
+          "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:20.151574+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:10:09+00:00",
+          "earliest_usable_published_at": "2027-01-01T04:10:27+00:00",
+          "latest_usable_published_at": "2027-01-01T13:10:09+00:00",
+          "error": null
+        },
+        {
+          "source_id": "lemonde",
+          "name": "Le Monde",
+          "url": "https://www.lemonde.fr/rss/une.xml",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:20.288249+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:40:34+00:00",
+          "earliest_usable_published_at": "2027-01-01T07:00:09+00:00",
+          "latest_usable_published_at": "2027-01-01T13:40:34+00:00",
+          "error": null
+        },
+        {
+          "source_id": "wsj",
+          "name": "Wall Street Journal",
+          "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2027-01-01T13:53:20.423295+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 6,
+          "latest_published_at": "2025-01-27T19:26:00+00:00",
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "nyt",
+          "name": "New York Times",
+          "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:20.563208+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:39:47+00:00",
+          "earliest_usable_published_at": "2027-01-01T09:59:03+00:00",
+          "latest_usable_published_at": "2027-01-01T13:39:47+00:00",
+          "error": null
+        },
+        {
+          "source_id": "nikkei",
+          "name": "Nikkei Asia",
+          "url": "https://asia.nikkei.com/rss/feed/nar",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2027-01-01T13:53:20.628323+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 0,
+          "undated_article_count": 6,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "scmp",
+          "name": "SCMP",
+          "url": "https://www.scmp.com/rss/91/feed",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:20.717348+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:01:00+00:00",
+          "earliest_usable_published_at": "2027-01-01T11:22:04+00:00",
+          "latest_usable_published_at": "2027-01-01T13:01:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "aljazeera",
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/xml/rss/all.xml",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:21.121683+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:25:57+00:00",
+          "earliest_usable_published_at": "2027-01-01T12:52:59+00:00",
+          "latest_usable_published_at": "2027-01-01T13:25:57+00:00",
+          "error": null
+        },
+        {
+          "source_id": "bloomberg",
+          "name": "Bloomberg",
+          "url": "https://feeds.bloomberg.com/markets/news.rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:21.346967+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T12:04:56+00:00",
+          "earliest_usable_published_at": "2027-01-01T04:35:14+00:00",
+          "latest_usable_published_at": "2027-01-01T12:04:56+00:00",
+          "error": null
+        },
+        {
+          "source_id": "france24",
+          "name": "France 24",
+          "url": "https://www.france24.com/en/rss",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:21.780792+00:00",
+          "candidate_count": 6,
+          "usable_article_count": 6,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": "2027-01-01T13:34:34+00:00",
+          "earliest_usable_published_at": "2027-01-01T11:43:12+00:00",
+          "latest_usable_published_at": "2027-01-01T13:34:34+00:00",
+          "error": null
+        },
+        {
+          "source_id": "eu",
+          "name": "EU-kommisjonen",
+          "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+          "status": "current",
+          "attempted_at": "2027-01-01T13:53:21.950360+00:00",
+          "candidate_count": 4,
+          "usable_article_count": 1,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 3,
+          "latest_published_at": "2026-12-31T23:00:00+00:00",
+          "earliest_usable_published_at": "2026-12-31T23:00:00+00:00",
+          "latest_usable_published_at": "2026-12-31T23:00:00+00:00",
+          "error": null
+        },
+        {
+          "source_id": "eia",
+          "name": "EIA",
+          "url": "https://www.eia.gov/rss/todayinenergy.xml",
+          "status": "no_current_dated_articles",
+          "attempted_at": "2027-01-01T13:53:22.638279+00:00",
+          "candidate_count": 4,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 4,
+          "latest_published_at": "2026-12-30T14:00:00+00:00",
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": null
+        },
+        {
+          "source_id": "esa",
+          "name": "ESA",
+          "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+          "status": "fetch_failed",
+          "attempted_at": "2027-01-01T13:53:22.907820+00:00",
+          "candidate_count": 0,
+          "usable_article_count": 0,
+          "undated_article_count": 0,
+          "future_article_count": 0,
+          "stale_article_count": 0,
+          "latest_published_at": null,
+          "earliest_usable_published_at": null,
+          "latest_usable_published_at": null,
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "known_unavailable_sources": [
+        {
+          "id": "dagbladet",
+          "name": "Dagbladet",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "klassekampen",
+          "name": "Klassekampen",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "abcnyheter",
+          "name": "ABC Nyheter",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters",
+          "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+        },
+        {
+          "id": "ap",
+          "name": "Associated Press",
+          "reason": "Har stengt offentlig RSS (401)"
+        },
+        {
+          "id": "jyllandsposten",
+          "name": "Jyllands-Posten",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "lesechos",
+          "name": "Les Echos",
+          "reason": "Blokkerer automatisert henting (403)"
+        },
+        {
+          "id": "times",
+          "name": "The Times",
+          "reason": "Ikke tilgjengelig uten abonnement"
+        },
+        {
+          "id": "osce",
+          "name": "OSCE",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "iea",
+          "name": "IEA",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "opec",
+          "name": "OPEC",
+          "reason": "Blokkerer automatisert henting"
+        },
+        {
+          "id": "un",
+          "name": "FN",
+          "reason": "Feed ustabil ved verifisering"
+        }
+      ]
+    },
+    "status": {
+      "attempted_at": "2027-01-01T14:53:12.292714+01:00",
+      "source_attempts": [
+        {
+          "source_id": "nrk",
+          "attempted_at": "2027-01-01T13:53:12.292741+00:00"
+        },
+        {
+          "source_id": "dn",
+          "attempted_at": "2027-01-01T13:53:12.656916+00:00"
+        },
+        {
+          "source_id": "e24",
+          "attempted_at": "2027-01-01T13:53:13.478449+00:00"
+        },
+        {
+          "source_id": "vg",
+          "attempted_at": "2027-01-01T13:53:13.744669+00:00"
+        },
+        {
+          "source_id": "aftenposten",
+          "attempted_at": "2027-01-01T13:53:14.329320+00:00"
+        },
+        {
+          "source_id": "tv2",
+          "attempted_at": "2027-01-01T13:53:14.768312+00:00"
+        },
+        {
+          "source_id": "nettavisen",
+          "attempted_at": "2027-01-01T13:53:15.494155+00:00"
+        },
+        {
+          "source_id": "di",
+          "attempted_at": "2027-01-01T13:53:16.287920+00:00"
+        },
+        {
+          "source_id": "svd",
+          "attempted_at": "2027-01-01T13:53:16.859736+00:00"
+        },
+        {
+          "source_id": "borsen",
+          "attempted_at": "2027-01-01T13:53:17.425828+00:00"
+        },
+        {
+          "source_id": "politiken",
+          "attempted_at": "2027-01-01T13:53:18.098150+00:00"
+        },
+        {
+          "source_id": "kauppalehti",
+          "attempted_at": "2027-01-01T13:53:18.182776+00:00"
+        },
+        {
+          "source_id": "hs",
+          "attempted_at": "2027-01-01T13:53:18.780619+00:00"
+        },
+        {
+          "source_id": "handelsblatt",
+          "attempted_at": "2027-01-01T13:53:18.910646+00:00"
+        },
+        {
+          "source_id": "faz",
+          "attempted_at": "2027-01-01T13:53:19.055127+00:00"
+        },
+        {
+          "source_id": "ft",
+          "attempted_at": "2027-01-01T13:53:19.381791+00:00"
+        },
+        {
+          "source_id": "bbc",
+          "attempted_at": "2027-01-01T13:53:20.151574+00:00"
+        },
+        {
+          "source_id": "lemonde",
+          "attempted_at": "2027-01-01T13:53:20.288249+00:00"
+        },
+        {
+          "source_id": "wsj",
+          "attempted_at": "2027-01-01T13:53:20.423295+00:00"
+        },
+        {
+          "source_id": "nyt",
+          "attempted_at": "2027-01-01T13:53:20.563208+00:00"
+        },
+        {
+          "source_id": "nikkei",
+          "attempted_at": "2027-01-01T13:53:20.628323+00:00"
+        },
+        {
+          "source_id": "scmp",
+          "attempted_at": "2027-01-01T13:53:20.717348+00:00"
+        },
+        {
+          "source_id": "aljazeera",
+          "attempted_at": "2027-01-01T13:53:21.121683+00:00"
+        },
+        {
+          "source_id": "bloomberg",
+          "attempted_at": "2027-01-01T13:53:21.346967+00:00"
+        },
+        {
+          "source_id": "france24",
+          "attempted_at": "2027-01-01T13:53:21.780792+00:00"
+        },
+        {
+          "source_id": "eu",
+          "attempted_at": "2027-01-01T13:53:21.950360+00:00"
+        },
+        {
+          "source_id": "eia",
+          "attempted_at": "2027-01-01T13:53:22.638279+00:00"
+        },
+        {
+          "source_id": "esa",
+          "attempted_at": "2027-01-01T13:53:22.907820+00:00"
+        }
+      ],
+      "source_errors": [
+        {
+          "source": "ESA",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ],
+      "unavailable_sources": [
+        {
+          "id": "dagbladet",
+          "name": "Dagbladet",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "klassekampen",
+          "name": "Klassekampen",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "abcnyheter",
+          "name": "ABC Nyheter",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "reuters",
+          "name": "Reuters",
+          "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+        },
+        {
+          "id": "ap",
+          "name": "Associated Press",
+          "reason": "Har stengt offentlig RSS (401)"
+        },
+        {
+          "id": "jyllandsposten",
+          "name": "Jyllands-Posten",
+          "reason": "Ingen offentlig RSS-feed funnet"
+        },
+        {
+          "id": "lesechos",
+          "name": "Les Echos",
+          "reason": "Blokkerer automatisert henting (403)"
+        },
+        {
+          "id": "times",
+          "name": "The Times",
+          "reason": "Ikke tilgjengelig uten abonnement"
+        },
+        {
+          "id": "osce",
+          "name": "OSCE",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "iea",
+          "name": "IEA",
+          "reason": "Ingen fungerende RSS-feed"
+        },
+        {
+          "id": "opec",
+          "name": "OPEC",
+          "reason": "Blokkerer automatisert henting"
+        },
+        {
+          "id": "un",
+          "name": "FN",
+          "reason": "Feed ustabil ved verifisering"
+        }
+      ],
+      "source_health": {
+        "status": "degraded",
+        "coverage": {
+          "configured_source_count": 28,
+          "desired_source_count": 40,
+          "checked_source_count": 28,
+          "usable_source_count": 24,
+          "missing_source_count": 16,
+          "failed_source_count": 1,
+          "known_unavailable_source_count": 12,
+          "usable_article_count": 194,
+          "undated_article_count": 6,
+          "future_article_count": 0,
+          "stale_article_count": 22
+        },
+        "sources": [
+          {
+            "source_id": "nrk",
+            "name": "NRK",
+            "url": "https://www.nrk.no/nyheter/siste.rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:12.292741+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T11:44:25+00:00",
+            "earliest_usable_published_at": "2026-12-31T23:35:52+00:00",
+            "latest_usable_published_at": "2027-01-01T11:44:25+00:00",
+            "error": null
+          },
+          {
+            "source_id": "dn",
+            "name": "DN",
+            "url": "https://services.dn.no/api/feed/rss/",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:12.656916+00:00",
+            "candidate_count": 10,
+            "usable_article_count": 10,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:20:12+00:00",
+            "earliest_usable_published_at": "2026-12-31T13:55:18+00:00",
+            "latest_usable_published_at": "2027-01-01T13:20:12+00:00",
+            "error": null
+          },
+          {
+            "source_id": "e24",
+            "name": "E24",
+            "url": "https://e24.no/rss2",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:13.478449+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 9,
+            "latest_published_at": "2027-01-01T12:48:10+00:00",
+            "earliest_usable_published_at": "2026-12-31T14:30:58+00:00",
+            "latest_usable_published_at": "2027-01-01T12:48:10+00:00",
+            "error": null
+          },
+          {
+            "source_id": "vg",
+            "name": "VG",
+            "url": "https://www.vg.no/rss/feed/",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:13.744669+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T12:45:02+00:00",
+            "earliest_usable_published_at": "2027-01-01T06:26:36+00:00",
+            "latest_usable_published_at": "2027-01-01T12:45:02+00:00",
+            "error": null
+          },
+          {
+            "source_id": "aftenposten",
+            "name": "Aftenposten",
+            "url": "https://www.aftenposten.no/rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:14.329320+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:29:54+00:00",
+            "earliest_usable_published_at": "2027-01-01T06:07:06+00:00",
+            "latest_usable_published_at": "2027-01-01T13:29:54+00:00",
+            "error": null
+          },
+          {
+            "source_id": "tv2",
+            "name": "TV2",
+            "url": "https://www.tv2.no/rss/nyheter/",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:14.768312+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T12:29:44+00:00",
+            "earliest_usable_published_at": "2026-12-31T20:18:19+00:00",
+            "latest_usable_published_at": "2027-01-01T12:29:44+00:00",
+            "error": null
+          },
+          {
+            "source_id": "nettavisen",
+            "name": "Nettavisen",
+            "url": "https://www.nettavisen.no/service/rich-rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:15.494155+00:00",
+            "candidate_count": 15,
+            "usable_article_count": 15,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:29:31+00:00",
+            "earliest_usable_published_at": "2027-01-01T11:21:24+00:00",
+            "latest_usable_published_at": "2027-01-01T13:29:31+00:00",
+            "error": null
+          },
+          {
+            "source_id": "di",
+            "name": "Dagens Industri",
+            "url": "https://www.di.se/rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:16.287920+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:13:09+00:00",
+            "earliest_usable_published_at": "2027-01-01T10:14:03+00:00",
+            "latest_usable_published_at": "2027-01-01T13:13:09+00:00",
+            "error": null
+          },
+          {
+            "source_id": "svd",
+            "name": "Svenska Dagbladet",
+            "url": "https://www.svd.se/feed/articles.rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:16.859736+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:37:59+00:00",
+            "earliest_usable_published_at": "2027-01-01T13:00:00+00:00",
+            "latest_usable_published_at": "2027-01-01T13:37:59+00:00",
+            "error": null
+          },
+          {
+            "source_id": "borsen",
+            "name": "Børsen",
+            "url": "https://borsen.dk/rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:17.425828+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:33:40+00:00",
+            "earliest_usable_published_at": "2027-01-01T10:19:55+00:00",
+            "latest_usable_published_at": "2027-01-01T13:33:40+00:00",
+            "error": null
+          },
+          {
+            "source_id": "politiken",
+            "name": "Politiken",
+            "url": "https://politiken.dk/rss/senestenyt.rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:18.098150+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:42:03+00:00",
+            "earliest_usable_published_at": "2027-01-01T10:45:23+00:00",
+            "latest_usable_published_at": "2027-01-01T13:42:03+00:00",
+            "error": null
+          },
+          {
+            "source_id": "kauppalehti",
+            "name": "Kauppalehti",
+            "url": "https://feeds.kauppalehti.fi/rss/main",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:18.182776+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:35:00+00:00",
+            "earliest_usable_published_at": "2027-01-01T08:05:00+00:00",
+            "latest_usable_published_at": "2027-01-01T13:35:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "hs",
+            "name": "Helsingin Sanomat",
+            "url": "https://www.hs.fi/rss/tuoreimmat.xml",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:18.780619+00:00",
+            "candidate_count": 7,
+            "usable_article_count": 7,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:30:00+00:00",
+            "earliest_usable_published_at": "2027-01-01T12:21:00+00:00",
+            "latest_usable_published_at": "2027-01-01T13:30:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "handelsblatt",
+            "name": "Handelsblatt",
+            "url": "https://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:18.910646+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:37:25+00:00",
+            "earliest_usable_published_at": "2027-01-01T12:33:08+00:00",
+            "latest_usable_published_at": "2027-01-01T13:37:25+00:00",
+            "error": null
+          },
+          {
+            "source_id": "faz",
+            "name": "FAZ",
+            "url": "https://www.faz.net/rss/aktuell/",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:19.055127+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:03:02+00:00",
+            "earliest_usable_published_at": "2027-01-01T10:16:24+00:00",
+            "latest_usable_published_at": "2027-01-01T13:03:02+00:00",
+            "error": null
+          },
+          {
+            "source_id": "ft",
+            "name": "Financial Times",
+            "url": "https://www.ft.com/rss/home",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:19.381791+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T11:17:08+00:00",
+            "earliest_usable_published_at": "2027-01-01T02:55:23+00:00",
+            "latest_usable_published_at": "2027-01-01T11:17:08+00:00",
+            "error": null
+          },
+          {
+            "source_id": "bbc",
+            "name": "BBC",
+            "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:20.151574+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:10:09+00:00",
+            "earliest_usable_published_at": "2027-01-01T04:10:27+00:00",
+            "latest_usable_published_at": "2027-01-01T13:10:09+00:00",
+            "error": null
+          },
+          {
+            "source_id": "lemonde",
+            "name": "Le Monde",
+            "url": "https://www.lemonde.fr/rss/une.xml",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:20.288249+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:40:34+00:00",
+            "earliest_usable_published_at": "2027-01-01T07:00:09+00:00",
+            "latest_usable_published_at": "2027-01-01T13:40:34+00:00",
+            "error": null
+          },
+          {
+            "source_id": "wsj",
+            "name": "Wall Street Journal",
+            "url": "https://feeds.a.dj.com/rss/RSSMarketsMain.xml",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2027-01-01T13:53:20.423295+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 6,
+            "latest_published_at": "2025-01-27T19:26:00+00:00",
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "nyt",
+            "name": "New York Times",
+            "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:20.563208+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:39:47+00:00",
+            "earliest_usable_published_at": "2027-01-01T09:59:03+00:00",
+            "latest_usable_published_at": "2027-01-01T13:39:47+00:00",
+            "error": null
+          },
+          {
+            "source_id": "nikkei",
+            "name": "Nikkei Asia",
+            "url": "https://asia.nikkei.com/rss/feed/nar",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2027-01-01T13:53:20.628323+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 0,
+            "undated_article_count": 6,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "scmp",
+            "name": "SCMP",
+            "url": "https://www.scmp.com/rss/91/feed",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:20.717348+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:01:00+00:00",
+            "earliest_usable_published_at": "2027-01-01T11:22:04+00:00",
+            "latest_usable_published_at": "2027-01-01T13:01:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "aljazeera",
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/xml/rss/all.xml",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:21.121683+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:25:57+00:00",
+            "earliest_usable_published_at": "2027-01-01T12:52:59+00:00",
+            "latest_usable_published_at": "2027-01-01T13:25:57+00:00",
+            "error": null
+          },
+          {
+            "source_id": "bloomberg",
+            "name": "Bloomberg",
+            "url": "https://feeds.bloomberg.com/markets/news.rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:21.346967+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T12:04:56+00:00",
+            "earliest_usable_published_at": "2027-01-01T04:35:14+00:00",
+            "latest_usable_published_at": "2027-01-01T12:04:56+00:00",
+            "error": null
+          },
+          {
+            "source_id": "france24",
+            "name": "France 24",
+            "url": "https://www.france24.com/en/rss",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:21.780792+00:00",
+            "candidate_count": 6,
+            "usable_article_count": 6,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": "2027-01-01T13:34:34+00:00",
+            "earliest_usable_published_at": "2027-01-01T11:43:12+00:00",
+            "latest_usable_published_at": "2027-01-01T13:34:34+00:00",
+            "error": null
+          },
+          {
+            "source_id": "eu",
+            "name": "EU-kommisjonen",
+            "url": "https://ec.europa.eu/commission/presscorner/api/rss?language=en",
+            "status": "current",
+            "attempted_at": "2027-01-01T13:53:21.950360+00:00",
+            "candidate_count": 4,
+            "usable_article_count": 1,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 3,
+            "latest_published_at": "2026-12-31T23:00:00+00:00",
+            "earliest_usable_published_at": "2026-12-31T23:00:00+00:00",
+            "latest_usable_published_at": "2026-12-31T23:00:00+00:00",
+            "error": null
+          },
+          {
+            "source_id": "eia",
+            "name": "EIA",
+            "url": "https://www.eia.gov/rss/todayinenergy.xml",
+            "status": "no_current_dated_articles",
+            "attempted_at": "2027-01-01T13:53:22.638279+00:00",
+            "candidate_count": 4,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 4,
+            "latest_published_at": "2026-12-30T14:00:00+00:00",
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": null
+          },
+          {
+            "source_id": "esa",
+            "name": "ESA",
+            "url": "https://www.esa.int/rssfeed/Our_Activities/Space_News",
+            "status": "fetch_failed",
+            "attempted_at": "2027-01-01T13:53:22.907820+00:00",
+            "candidate_count": 0,
+            "usable_article_count": 0,
+            "undated_article_count": 0,
+            "future_article_count": 0,
+            "stale_article_count": 0,
+            "latest_published_at": null,
+            "earliest_usable_published_at": null,
+            "latest_usable_published_at": null,
+            "error": "HTTP Error 404: Not Found"
+          }
+        ],
+        "known_unavailable_sources": [
+          {
+            "id": "dagbladet",
+            "name": "Dagbladet",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "klassekampen",
+            "name": "Klassekampen",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "abcnyheter",
+            "name": "ABC Nyheter",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "reuters",
+            "name": "Reuters",
+            "reason": "Har stengt offentlig RSS (401) – dekkes delvis av Bloomberg og France 24"
+          },
+          {
+            "id": "ap",
+            "name": "Associated Press",
+            "reason": "Har stengt offentlig RSS (401)"
+          },
+          {
+            "id": "jyllandsposten",
+            "name": "Jyllands-Posten",
+            "reason": "Ingen offentlig RSS-feed funnet"
+          },
+          {
+            "id": "lesechos",
+            "name": "Les Echos",
+            "reason": "Blokkerer automatisert henting (403)"
+          },
+          {
+            "id": "times",
+            "name": "The Times",
+            "reason": "Ikke tilgjengelig uten abonnement"
+          },
+          {
+            "id": "osce",
+            "name": "OSCE",
+            "reason": "Ingen fungerende RSS-feed"
+          },
+          {
+            "id": "iea",
+            "name": "IEA",
+            "reason": "Ingen fungerende RSS-feed"
+          },
+          {
+            "id": "opec",
+            "name": "OPEC",
+            "reason": "Blokkerer automatisert henting"
+          },
+          {
+            "id": "un",
+            "name": "FN",
+            "reason": "Feed ustabil ved verifisering"
+          }
+        ]
+      },
+      "dropped_count": 14,
+      "drop_reasons": []
+    }
+  }
+}
